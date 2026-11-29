@@ -1,0 +1,4 @@
+{"src": "/home/claude/gtaday/clips/ishowspeed_m04.mp4", "t": 5.0, "crop": [400, 300, 1280, 720],
+ "arrow": {"to": [760, 660], "from": [260, 330]},
+ "face": "photos/ishowspeed-rage.jpg", "face_side": "right", "face_h": 0.92,
+ "logo": {"at": [820, 190], "h": 300}}
