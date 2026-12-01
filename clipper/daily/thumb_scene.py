@@ -14,7 +14,8 @@ spec = {"src": "$WORK/clips/x.mp4", "t": 9.0,            # or "image": an AI sce
         "face": "photos/ishowspeed-shock.jpg", "face_side": "left",   # optional owner photo
         "name": "KAI CENAT",                              # optional small name chip (top-left; use when no face)
         "logo": {"at": [cx, cy], "h": 280},               # optional "GTA VI" title, OUTPUT px (1920x1080), GTA 6 streams only
-        "words": ["HE DID *WHAT?!*"]}                     # optional, 0-1 line; the examples use none"""
+        "words": ["HE DID *WHAT?!*"],                     # optional, 0-1 line; the examples use none
+        "no_ai": true}                                    # IRL frame (a real person in it): 4K by plain resize, no AI upscale"""
 import json, math, os, sys
 from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageOps
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -103,8 +104,8 @@ def make(spec, out, k=1):
     K = k; W, H = 1920 * K, 1080 * K
     src = T.grab(spec); x0, y0, cw, ch = spec.get('crop') or [0, 0, src.width, src.height]
     scene = src.crop((x0, y0, x0 + cw, y0 + ch))
-    if K > 1:                                   # real detail for 4K: AI-upscale the GAME frame only (never a face)
-        import upscale; scene = upscale.x4(scene)
+    if K > 1 and not spec.get('no_ai'):         # real detail for 4K: AI-upscale the GAME frame only (never a face)
+        import upscale; scene = upscale.x4(scene)   # IRL frames with a real person: "no_ai": true -> plain LANCZOS resize
     img = cinematic(scene.resize((W, H), Image.LANCZOS)).convert('RGBA')
     s = W / cw; P = lambda p: (int((p[0] - x0) * s), int((p[1] - y0) * s))
     if spec.get('face'):

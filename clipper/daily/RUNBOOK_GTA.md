@@ -154,7 +154,8 @@ Example spec: `days/2026-11-26/thumbs/SptxAKRE5Pk.json` (live video SptxAKRE5Pk)
   timestamps around the peak, Read a contact sheet, take the sharpest and brightest. `crop` = 16:9 box with NO webcam,
   chat, HUD or Twitch overlay. `arrow.to` = the action, `arrow.from` = up-right of it, never over the face.
 - **4K:** `--4k` AI-upscales the GAME frame with `$D/upscale.py` (Real-ESRGAN general-x4v3, free, weights auto-download
-  from GitHub, ~20 s on CPU). Never run upscale.py on a person's photo.
+  from GitHub, ~20 s on CPU). Never run upscale.py on a person's photo; an IRL stream frame (a real person in it) gets
+  `"no_ai": true` in the spec (plain resize to 4K).
 - **Face:** ONLY an owner-supplied photo from the repo's photos/ folder, and ONLY of a streamer who is really in the
   video (Speed's face on a Speed video). `"face": "photos/ishowspeed-rage.jpg", "face_side": "left", "face_h": 0.92`
   uses its ready cutout `photos/ishowspeed-rage_cut.png`. A new owner photo needs a cutout once (thumb/cutout.py GrabCut,

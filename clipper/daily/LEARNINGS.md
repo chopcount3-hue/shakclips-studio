@@ -19,8 +19,9 @@ supporting. Everything not proven yet is an experiment.
 8. Ad-safe only: no sexual content or nudity, real violence or slurs; bleep strong swears (lib.bleeps does it from the transcript).
 9. Long videos (owner, 26 Nov): NO voiceover. Silent title card before every moment + captions, labels, slow-mo replays,
    flash/shake, owner SFX, music bed (RUNBOOK step 6). Thumbnails: 'scene' style in 4K (thumb_scene.py --4k, step 6b).
-10. Speed first (29 Nov, 3 videos): Speed-centred misfortune moments are the only breakouts (speed_crash 14,000 @40 h,
-   speed_save 3,000, speed_early 1,200 @16 h); Kai-only moments stall at 1.2-1.6k (kai_bag, kai_wasted, kai_chase 303 @9 h).
+10. Speed first (29 Nov, confirmed 1 Dec with 5 videos): Speed-centred moments are the only breakouts, with or without Kai
+   (speed_crash 16,000 @88 h, speed_ending 11,000 @40 h and speed_car 6,900 @33 h = Speed SOLO, speed_save 3,000);
+   Kai-only moments stall at 0.8-1.8k (kai_bag 1,800, kai_wasted 1,300, kai_chase 832 @57 h).
 
 ## Sunday reviews
 ### /yt-audit 2026-11-29 (ONE fix)
@@ -49,8 +50,9 @@ supporting. Everything not proven yet is an experiment.
 | 2026-11-25 | Short length inside 15-24 s | A: 14-17 s (jynxzi_brake 17 s) vs B: 20-24 s (agent00_sf90 22 s); both music bed 0.07, name-first statement titles, framed | views at 24/48 h | CLOSED 27 Nov: A jynxzi_brake 978 @40 h vs B agent00_sf90 229 @33 h. A (14-17 s) wins; kai_wasted (16 s) 920 @9 h agrees |
 | 2026-11-26 | 'fit' style (stream moments, blurred bg + title box + face zooms) vs the old framed GTA Shorts | kai_speed_rage (29 s, Kai+Speed $1M race) + 2nd fit Short; baseline = framed Shorts' ~1k @24 h | views at 24/48 h vs ~1k baseline | early 27 Nov: kai_speed_rage 1,100 @16 h, kai_wasted 920 @9 h (fastest 9 h read yet; framed B-side agent00 was 190 @9 h). Fit ≥ framed so far; CLOSED 28 Nov: kai_speed_rage 1,200 @40 h, kai_wasted ~1,000 @33 h, speed_crash 4,100 @16 h, kai_bag 1,200 @9 h. Fit ≥ framed (4 of 4 got the feed test, one 4x breakout): keep fit (rule 5) |
 | 2026-11-27 | new stream / creator in the fit style | A: Kai+Speed interaction, both cams (speed_crash, 20.6 s) vs B: Kai solo win (kai_bag, 20.4 s); both fit, same stream | views at 24/48 h | CLOSED 29 Nov: A speed_crash 14,000 @40 h (channel record, ~9x) vs B kai_bag 1,600 @33 h. A wins -> rule 10 (Speed misfortune first) |
-| 2026-11-28 | Short title wording (viral swipe structure) | A: two big names + one ALL-CAPS verb + 😭 ("Kai Cenat & Speed ...") vs B: one name + plain statement; both Kai+Speed both-cam interaction moments, fit, 15-20 s | views at 24/48 h | early 29 Nov: A speed_early 1,200 @16 h vs B kai_chase 303 @9 h; A leads, final read 30 Nov |
-| 2026-11-29 | Speed SOLO stream (no Kai on call) | A: speed_ending (Speed argues about his bad ending, talk-driven, 19.0 s) vs B: speed_car (friend wrecks his car while he's in the bathroom, situation-driven, 19.2 s); both Speed's 52-h marathon finale VOD, fit, ALL-CAPS-word titles | views at 24/48 h vs the ~1k feed test and the Kai+Speed Shorts | pending |
+| 2026-11-28 | Short title wording (viral swipe structure) | A: two big names + one ALL-CAPS verb + 😭 ("Kai Cenat & Speed ...") vs B: one name + plain statement; both Kai+Speed both-cam interaction moments, fit, 15-20 s | views at 24/48 h | CLOSED 1 Dec: A speed_early 1,600 @64 h vs B kai_chase 832 @57 h. A ~2x, but neither broke the ~1-2k band: wording helps a little, the streamer decides |
+| 2026-11-29 | Speed SOLO stream (no Kai on call) | A: speed_ending (Speed argues about his bad ending, talk-driven, 19.0 s) vs B: speed_car (friend wrecks his car while he's in the bathroom, situation-driven, 19.2 s); both Speed's 52-h marathon finale VOD, fit, ALL-CAPS-word titles | views at 24/48 h vs the ~1k feed test and the Kai+Speed Shorts | CLOSED 1 Dec: A speed_ending 11,000 @40 h vs B speed_car 6,900 @33 h. BOTH broke out (6-10x the Kai Shorts). Speed solo carries it; talk-driven slightly ahead. Rule 10 extended |
+| 2026-12-01 | freshness vs Speed | A: Speed solo from an 11-day-old VOD (2934870795 "NOT ENDING TILL I FINISH") vs B: Kai's newest stream (2945762113, <12 h old, non-GTA, holiday stream); both fit, names first, 15-20 s | views at 24/48 h | pending |
 
 Ideas queue (pick the top one when no experiment is running):
 - long-video thumbnail words: emotion ("NOT READY") vs dare ("TRUST ME BRO") vs question ("WHY?!"); circle vs no circle
@@ -58,6 +60,9 @@ Ideas queue (pick the top one when no experiment is running):
 - upload spacing: 3+ h between Shorts vs 1 h (pixel_crash went out 1 h after speed_save and got 9 views)
 
 ## Craft notes (defects found in review and how they were fixed)
+- 2026-12-01: the 🫡 emoji rendered as a grey blob (sticker) in the fit Short; swapped for 💪. Check every new emoji on the review sheet.
+- 2026-12-01: IRL stream frames contain a real person, so the 4K scene thumbnail must NOT be AI-upscaled: thumb_scene.py now takes "no_ai": true (plain LANCZOS to 4K). Also moved the arrow tip off Kai's face (first try covered it).
+- 2026-12-01: IRL streams: read chat for "song/music/AC DC" in each window (chat.json) before using it; chat asking for music = none playing, "the song is bad" = music audible. Donation media alerts can show film clips (Iron Man at m12 ~59 s): keep ranges away.
 - 2026-11-29: speed_car's opening range [14,16] showed the supercar tiny and undamaged, so the "WRECKED CAR" title box had no proof on screen. Moved it to [2.2,4.4] (the crash/smoke) and dropped the NPC subtitle words there with rep. Put the proof of the title box on screen in the first 5 s.
 - 2026-11-29: Whisper heard "it's insured" as "it's answer"; fixed with rep in the Short and REP in make_long.py. Read odd caption words against what is happening.
 - 2026-11-29: thumbnail frame came from 1 s before the long's moment started; added a 3.6 s moment (the crash) to the long so the thumbnail really happens in the video.
@@ -114,6 +119,18 @@ Ideas queue (pick the top one when no experiment is running):
   The long render takes ~8 min and fit100 ~10 min, so run both with nohup and poll.
 
 ## Daily log (newest first; 3-6 lines per day: what was posted, top/bottom performer and why, what changes tomorrow)
+### 2026-12-01 (08:13 UTC daily run; the 30 Nov run left no commit, so no posts on 30 Nov)
+- Stats (yt-dlp flat list): speed_ending 6317i6rNyEw 11,000 @40 h (2nd best ever), speed_car QxOuD0GZ25g 6,900 @33 h, speed_crash 16,000 @88 h, kai_bag 1,800 @81 h, speed_early 1,600 @64 h, kai_chase 832 @57 h.
+  Longs: e84nxEwUdWI 0 @36 h, hsqrftBQubs 0 @60 h (11 longs, all 0-3 views).
+- Main lesson: Speed SOLO breaks out too (both 29 Nov Speed-solo Shorts 7-11k); Speed's name is the engine, Kai alone stays at ~1-2k. Closed both open tests; rule 10 extended.
+- /yt-viral (6 channels): NeverMissClip "Speed & Kai Cenat Most Viewed 20 Vs 1 Clips" 238x, SpeedUniverse "Bro Eats Anything 😭😂" 138x, "Ranking Tota Most Popular Clips Ever" 105x,
+  "IShowSpeed And His Mom Saddest Moments" 68x, CutPro "Kai Cenat Fails The Easiest Gta V Mission! 😂😂" 41x. Shared: Speed (or "Bro") + one plain behaviour word + 😭/😂, short.
+- Streams: pick --days 4 = Agent00 x2, Fanum, and Kai's NEW IRL stream 2945762113 ("Building the Iron Man Suit", 5.6 h, 30 Nov; VOD title now "Offline"). Speed's unused 2934870795 "NOT ENDING TILL I FINISH" via --days 12.
+  Rejected: Kai m13 (sexual talk), m07 (innuendo), m10/m11 (Christmas party with dancing = music risk), m00/m03 (song audible per chat), m04 (furniture sponsor read); Speed m02 (GTA trailer music), m13 (burned-in NPC swear subtitles), m10/m11 (hot tub).
+- Copy check (yt-dlp search): the suit reveal itself has copies (one "$20,000 War Machine" clip + Kai's own videos), so the Shorts took less-clipped moments: the chat-roast window (0 copies) and Speed's "pre-recorded" rant (0 copies).
+- Posted (all published via vidIQ, scheduled): speed_fake BvcbYaKuML4 (A, 19.1 s) 11:00 ET, long PfgBlBqxGrw "Kai Cenat Became Iron Man for $20,000" (7:26, 7 ranked moments, -14.3 LUFS, 95 MB, no voiceover; 4K scene thumb = suit lit in the dark with the mask open + arrow + KAI CENAT chip) 15:00 ET, kai_suit 5-SPw1lYM4A (B, 16.0 s) 18:00 ET.
+- Long follows a FRESH search topic ("kai cenat iron man suit": Kai's own suit videos have 0.9-1.9M) instead of the audit's "long from the best Short's stream": a test of whether search can give the long its first viewers. Pin a link to it under the Kai Short.
+- Tomorrow: first read of A vs B (freshness vs Speed); 36-60 h read of the long. Kai's suit VOD still has m03/m05/m10/m11 (rejected) only; Speed 2934870795 has 15 unused windows.
 ### 2026-11-29 (08:13 UTC daily run, Sunday)
 - Stats (yt-dlp flat list): speed_crash FZMYAyY0RU4 14,000 @40 h (channel record, 2nd wave), kai_bag 1,600 @33 h, speed_early 1,200 @16 h, kai_chase 303 @9 h, kai_wasted 1,300 @57 h. Longs: 0-3 views (all 9 dead, hsqrftBQubs 0 @12 h).
 - Main lesson: Speed's misfortune is the engine (speed_crash 9x kai_bag). Promoted rule 10. Today tests whether Speed ALONE (no Kai) carries it.
