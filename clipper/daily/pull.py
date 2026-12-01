@@ -5,6 +5,7 @@ usage: <cbx python> pull.py [name ...]      (default: every clip in $WORK/cands.
 Twitch clips get deleted within hours of going viral; a failed download is listed and skipped."""
 import concurrent.futures as cf, json, os, subprocess, sys
 from io import BytesIO
+from avsync import align_av
 WORK = os.environ.get('WORK', '/home/claude/gtaday'); HERE = os.path.dirname(os.path.abspath(__file__))
 TD = '/home/claude/clipper/bin/TwitchDownloaderCLI'
 C = {n['name']: n for n in json.load(open(os.path.join(WORK, 'cands.json')))}
@@ -19,11 +20,11 @@ def dl(name):
         for q in ('1080p60', '1080p', '720p60', '720p'):
             p = subprocess.run([TD, 'videodownload', '--id', c['vod'], '-b', str(int(c['a'])), '-e', str(int(c['b'])), '-q', q, '-o', out,
                                 '--collision', 'Overwrite', '-t', '6'], capture_output=True, text=True)
-            if p.returncode == 0 and os.path.exists(out) and os.path.getsize(out) > 100000: return name, 'vod ' + q
+            if p.returncode == 0 and os.path.exists(out) and os.path.getsize(out) > 100000: align_av(out); return name, 'vod ' + q
         return name, 'FAILED ' + (p.stdout + p.stderr)[-160:].replace('\n', ' ')
     for q in ('1080p60', '1080p', '720p60', '720p'):
         p = subprocess.run([TD, 'clipdownload', '--id', C[name]['slug'], '-q', q, '-o', out, '--collision', 'Overwrite'], capture_output=True, text=True)
-        if p.returncode == 0 and os.path.exists(out) and os.path.getsize(out) > 100000: return name, q
+        if p.returncode == 0 and os.path.exists(out) and os.path.getsize(out) > 100000: align_av(out); return name, q
     return name, 'FAILED ' + (p.stdout + p.stderr)[-160:].replace('\n', ' ')
 
 def sheet(name):

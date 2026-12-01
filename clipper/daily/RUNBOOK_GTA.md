@@ -116,6 +116,7 @@ Write `$WORK/make_day.py` like `$D/days/2026-11-25/make_m02.py` (lib.short defau
   from the transcript (lib.bleeps); check the transcript for any slur and add it to `extra_bleep`.
 ```bash
 python3 $WORK/make_day.py && bash $D/render_shorts.sh k1 k2      # every line must end "-> PASS"
+# changed pull.py / avsync.py / edit.py / render.py today? first: python3 $D/av_sync_test.py   (must print PASS: picture/sound sync)
 for k in k1 k2; do f=$(ls $WORK/shorts/$k/*.mp4 | head -1); ffmpeg -v error -y -i "$f" -vf "fps=8/$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"),scale=270:-1,tile=8x1" -frames:v 1 $WORK/review_$k.jpg; done
 ```
 Read every review sheet: the title box reads well, the zooms land on the right face (not chat or a corner), captions

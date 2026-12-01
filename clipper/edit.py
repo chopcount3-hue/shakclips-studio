@@ -191,8 +191,14 @@ def single_words(ass, words, cap_y, plan):
     open(ass, 'w').write(head + '[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n' + '\n'.join(keep + ev) + '\n')
 
 def concat(parts, out):
-    lst = out + '.txt'; open(lst, 'w').write(''.join(f"file '{p}'\n" for p in parts))
-    sh(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-map', '0:v', '-map', '0:a', '-c', 'copy', '-map_metadata', '-1', '-map_chapters', '-1', '-dn', out])
+    """join the cuts by DECODING them (concat filter), never by stream copy: a stream-copy join kept every cut's AAC
+    priming (~21 ms) plus its length rounding, so the voice slid ~30 ms later at each cut (owner, 1 Dec: "voice lag";
+    measured 117 ms late after 5 cuts with a flash+beep test). Decoded, each cut's sound stays locked to its picture."""
+    ins = [x for p in parts for x in ('-i', p)]
+    fc = ''.join(f'[{i}:v]setsar=1,fps={FPS},format=yuv420p[v{i}];[{i}:a]aformat=sample_rates=48000:channel_layouts=stereo[a{i}];' for i in range(len(parts)))
+    fc += ''.join(f'[v{i}][a{i}]' for i in range(len(parts))) + f'concat=n={len(parts)}:v=1:a=1[v][a]'   # zoom scaling leaves odd pixel shapes (SAR 2331:2332)
+    sh(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', fc, '-map', '[v]', '-map', '[a]', '-map_metadata', '-1', '-map_chapters', '-1', '-dn',
+        '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', '-r', str(FPS), '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', out])
     return float(sh(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out]).stdout)
 
 def xfade(a, b, out, kind, dur, da):

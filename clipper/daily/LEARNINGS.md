@@ -60,6 +60,12 @@ Ideas queue (pick the top one when no experiment is running):
 - upload spacing: 3+ h between Shorts vs 1 h (pixel_crash went out 1 h after speed_save and got 9 views)
 
 ## Craft notes (defects found in review and how they were fixed)
+- 2026-12-01 VOICE LAG (owner: "the shorts you uploaded have voice issues lag"). Two causes, both measured with a
+  flash+beep test and fixed: (1) edit.py joined the cuts by stream copy, keeping every cut's AAC priming, so the voice slid
+  ~30 ms later per cut (117 ms after 5 cuts); concat() now decodes and re-joins. (2) Twitch window downloads start the
+  picture ~1 s after the sound, and a cut starting in that first second threw every later cut ~350 ms out of sync
+  (11/27-12/01 Shorts whose first range starts < 1.0 s); pull.py now aligns each clip (avsync.align_av). After any change
+  to pull.py, avsync.py, edit.py or render.py run `python3 $D/av_sync_test.py` (must print PASS).
 - 2026-12-01: the 🫡 emoji rendered as a grey blob (sticker) in the fit Short; swapped for 💪. Check every new emoji on the review sheet.
 - 2026-12-01: IRL stream frames contain a real person, so the 4K scene thumbnail must NOT be AI-upscaled: thumb_scene.py now takes "no_ai": true (plain LANCZOS to 4K). Also moved the arrow tip off Kai's face (first try covered it).
 - 2026-12-01: IRL streams: read chat for "song/music/AC DC" in each window (chat.json) before using it; chat asking for music = none playing, "the song is bad" = music audible. Donation media alerts can show film clips (Iron Man at m12 ~59 s): keep ranges away.
