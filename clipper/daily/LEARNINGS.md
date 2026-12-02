@@ -52,7 +52,8 @@ supporting. Everything not proven yet is an experiment.
 | 2026-11-27 | new stream / creator in the fit style | A: Kai+Speed interaction, both cams (speed_crash, 20.6 s) vs B: Kai solo win (kai_bag, 20.4 s); both fit, same stream | views at 24/48 h | CLOSED 29 Nov: A speed_crash 14,000 @40 h (channel record, ~9x) vs B kai_bag 1,600 @33 h. A wins -> rule 10 (Speed misfortune first) |
 | 2026-11-28 | Short title wording (viral swipe structure) | A: two big names + one ALL-CAPS verb + 😭 ("Kai Cenat & Speed ...") vs B: one name + plain statement; both Kai+Speed both-cam interaction moments, fit, 15-20 s | views at 24/48 h | CLOSED 1 Dec: A speed_early 1,600 @64 h vs B kai_chase 832 @57 h. A ~2x, but neither broke the ~1-2k band: wording helps a little, the streamer decides |
 | 2026-11-29 | Speed SOLO stream (no Kai on call) | A: speed_ending (Speed argues about his bad ending, talk-driven, 19.0 s) vs B: speed_car (friend wrecks his car while he's in the bathroom, situation-driven, 19.2 s); both Speed's 52-h marathon finale VOD, fit, ALL-CAPS-word titles | views at 24/48 h vs the ~1k feed test and the Kai+Speed Shorts | CLOSED 1 Dec: A speed_ending 11,000 @40 h vs B speed_car 6,900 @33 h. BOTH broke out (6-10x the Kai Shorts). Speed solo carries it; talk-driven slightly ahead. Rule 10 extended |
-| 2026-12-01 | freshness vs Speed | A: Speed solo from an 11-day-old VOD (2934870795 "NOT ENDING TILL I FINISH") vs B: Kai's newest stream (2945762113, <12 h old, non-GTA, holiday stream); both fit, names first, 15-20 s | views at 24/48 h | pending |
+| 2026-12-01 | freshness vs Speed | A: Speed solo from an 11-day-old VOD (2934870795 "NOT ENDING TILL I FINISH") vs B: Kai's newest stream (2945762113, <12 h old, non-GTA, holiday stream); both fit, names first, 15-20 s | views at 24/48 h | early 2 Dec (owner re-uploads after the voice-lag fix): A speed_fake 1uEqFCQs3Wo 3,400 @~16 h vs B kai_suit b1OXiO5oQtc 994 @~9 h. Speed ahead; final read 3 Dec |
+| 2026-12-02 | how the setback is shown (both Speed solo, same 11-day-old VOD) | A: speed_froze, in-game story setback set up by NPC lines + Speed's reaction (17.6 s) vs B: speed_notend, Speed talking to chat about the fake ending (15.6 s); both fit, ALL-CAPS-word titles | views at 24/48 h | pending |
 
 Ideas queue (pick the top one when no experiment is running):
 - long-video thumbnail words: emotion ("NOT READY") vs dare ("TRUST ME BRO") vs question ("WHY?!"); circle vs no circle
@@ -60,6 +61,10 @@ Ideas queue (pick the top one when no experiment is running):
 - upload spacing: 3+ h between Shorts vs 1 h (pixel_crash went out 1 h after speed_save and got 9 views)
 
 ## Craft notes (defects found in review and how they were fixed)
+- 2026-12-02: two streams.py moments runs on two VODs of the SAME streamer both name windows ishowspeed_mXX, so cands.json held duplicate names. Renamed the 2nd VOD's windows to spd_mXX before pull.py. Rename right after the second run finishes.
+- 2026-12-02: Speed's Niko Bellic cutscene (870795 m13) has a fully nude NPC on screen; transcripts and chat gave no hint. Always Read the sheet before taking a window, even a famous moment.
+- 2026-12-02: first scene thumbnail put Speed's face cutout over the crashed car and the arrow tip on his headphones. Fix: crop so the action sits right of x≈900 (output px) when face_side is left, and aim the arrow at the action's far side.
+- 2026-12-02: a 10-min foreground longform run was killed while writing the trailer; always nohup it (as the 21 Nov note says) and poll.
 - 2026-12-01 VOICE LAG (owner: "the shorts you uploaded have voice issues lag"). Two causes, both measured with a
   flash+beep test and fixed: (1) edit.py joined the cuts by stream copy, keeping every cut's AAC priming, so the voice slid
   ~30 ms later per cut (117 ms after 5 cuts); concat() now decodes and re-joins. (2) Twitch window downloads start the
@@ -125,6 +130,16 @@ Ideas queue (pick the top one when no experiment is running):
   The long render takes ~8 min and fit100 ~10 min, so run both with nohup and poll.
 
 ## Daily log (newest first; 3-6 lines per day: what was posted, top/bottom performer and why, what changes tomorrow)
+### 2026-12-02 (08:13 UTC daily run)
+- Stats (yt-dlp flat list): speed_ending 14,000 @64 h, speed_car 7,900 @57 h, speed_crash 16,000 @112 h; owner re-uploads (voice-lag fix) speed_fake 1uEqFCQs3Wo 3,400 @~16 h, kai_suit b1OXiO5oQtc 994 @~9 h (posts.csv ids updated).
+  Longs: PfgBlBqxGrw (Iron Man search test) 1 @12 h, e84nxEwUdWI 0 @60 h: a fresh search topic did not give the long a first viewer either.
+- Main lesson: Speed keeps winning even from an 11-day-old VOD (3.4k vs Kai's fresh stream ~1k). Freshness matters less than Speed's name.
+- /yt-viral (6 channels): same top 5 as 1 Dec (NeverMissClip "Speed & Kai Cenat Most Viewed 20 Vs 1 Clips" 238x, SpeedUniverse "Bro Eats Anything 😭😂" 138x, "Ranking Tota..." 105x, "IShowSpeed And His Mom Saddest Moments" 68x, SIGMA SPEEDY "Bro met MESSI everywhere 💀" 52x). Shared: Speed + one plain behaviour + 😭/💀, short.
+- Streams: pick --days 4 had no Kai/Speed VOD (Agent00, chrisnxtdoor, Fanum only). Used Speed's 2934870795 (2 Shorts) + Speed's 47.5 h launch marathon 2932319814 (20M views, first use) for the long.
+  Rejected: 870795 m02 (trailer music), m12 (slur from his friend), m13/m14 (nude NPC in the Niko cutscene + drug lines), m09 (chat: music in the final-chapter intro), m05 (audio is NPC talk); marathon m04/m18 (sexual), m07 (chat: song audible), m16 (swears), m20.
+- Copy check (yt-dlp search): "Speed stayed up 48 hours... for nothing?" has 1 copy at 0 views; fake-ending moment 0 copies -> both OK.
+- Posted (all published via vidIQ, scheduled): speed_froze YUZLRMROiGM (A, 17.6 s) 11:00 ET, long WT-JearIuG4 "IShowSpeed's 48-Hour Marathon: Top 6 Funniest Moments" (6:02, 6 ranked moments, -14.3 LUFS, 95 MB, no voiceover; 4K scene thumb = car wrapped round a pole + Speed rage photo + GTA VI) 15:00 ET, speed_notend 75S_9SdmNtY (B, 15.6 s) 18:00 ET.
+- Tomorrow: final read of freshness test (speed_fake vs kai_suit) + first read of A/B; marathon 2932319814 still has ~15 unused windows (m00/m01 stream start, m08/m12-m15/m17 hype) and 2934870795 has m00/m01/m06/m07/m15.
 ### 2026-12-01 (08:13 UTC daily run; the 30 Nov run left no commit, so no posts on 30 Nov)
 - Stats (yt-dlp flat list): speed_ending 6317i6rNyEw 11,000 @40 h (2nd best ever), speed_car QxOuD0GZ25g 6,900 @33 h, speed_crash 16,000 @88 h, kai_bag 1,800 @81 h, speed_early 1,600 @64 h, kai_chase 832 @57 h.
   Longs: e84nxEwUdWI 0 @36 h, hsqrftBQubs 0 @60 h (11 longs, all 0-3 views).

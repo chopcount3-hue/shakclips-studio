@@ -1,0 +1,4 @@
+{"src": "/home/claude/gtaday/clips/spd_m11.mp4", "t": 19.5, "crop": [420, 230, 1100, 619],
+ "arrow": {"to": [1250, 410], "from": [1830, 160]},
+ "face": "photos/ishowspeed-rage.jpg", "face_side": "left", "face_h": 0.9,
+ "logo": {"at": [990, 150], "h": 260}}
