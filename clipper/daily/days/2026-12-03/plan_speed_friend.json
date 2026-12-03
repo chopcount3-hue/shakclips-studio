@@ -1,0 +1,308 @@
+{
+ "source": "/home/claude/gtaday/clips/spd_m08.mp4",
+ "transcript": "/home/claude/gtaday/tx/spd_m08.fixed.json",
+ "asr": "",
+ "min_word_prob": 0.5,
+ "min_narration": 0,
+ "cap_mode": "single",
+ "cap_size": 132,
+ "cap_colors": {
+  "OH": "yellow",
+  "MY": "yellow",
+  "GOSH": "yellow",
+  "GOD": "yellow",
+  "WOW": "yellow",
+  "BRO": "yellow",
+  "CHAT": "yellow",
+  "WAIT": "yellow",
+  "WHAT": "yellow",
+  "YO": "yellow",
+  "HOLY": "yellow",
+  "BRUH": "yellow",
+  "HUH": "yellow",
+  "GTA": "green",
+  "SIX": "green",
+  "6": "green",
+  "VI": "green",
+  "GOOD": "green",
+  "INSANE": "green",
+  "CRAZY": "green",
+  "PLAYING": "green",
+  "GAME": "green",
+  "FINALLY": "green",
+  "YES": "green",
+  "GRAPHICS": "green",
+  "BEAUTIFUL": "green",
+  "GO": "green",
+  "FIRE": "green",
+  "REAL": "green",
+  "WE": "green",
+  "W": "green",
+  "NO": "red",
+  "NAH": "red",
+  "CAN'T": "red",
+  "PLEASE": "red",
+  "STOP": "red",
+  "RUN": "red",
+  "COPS": "red",
+  "POLICE": "red",
+  "DEAD": "red",
+  "DIED": "red"
+ },
+ "hook_size": 80,
+ "note_size": 92,
+ "sfx_dirs": [
+  "/home/claude/gtaday/sfx_user_safe",
+  "/home/claude/studio/clipper/sfx/made",
+  "/home/claude/studio/clipper/sfx/drive",
+  "/home/claude/studio/clipper/sfx/cc0"
+ ],
+ "cut_sfx": {
+  "name": "swipe_swoosh_transition",
+  "gain": 0.22,
+  "every": 3
+ },
+ "layout": "blur",
+ "zoom": 1.0,
+ "title_png": "/home/claude/gtaday/titles/title_e5cc3dca31.png",
+ "music": {
+  "file": "/home/claude/studio/clipper/bgm/funny/sneaky_snitch.mp3",
+  "gain": 0.06,
+  "from": 0
+ },
+ "clips": [
+  {
+   "title": "Speed's Friend TOUCHED His 48-Hour Save 😭 #ishowspeed #shorts",
+   "hook": "",
+   "ranges": [
+    [
+     0.0,
+     1.6
+    ],
+    [
+     19.0,
+     20.3
+    ],
+    [
+     31.8,
+     33.6
+    ],
+    [
+     37.7,
+     38.8
+    ],
+    [
+     39.8,
+     41.5
+    ],
+    [
+     45.8,
+     48.0
+    ],
+    [
+     58.2,
+     62.2
+    ]
+   ],
+   "notes": [
+    {
+     "src_t": 0.05,
+     "text": "SPEED IS IN THE BATHROOM 🚽",
+     "color": "yellow",
+     "sfx": "poink",
+     "gain": 0.4,
+     "dur": 1.5,
+     "y": 0.37,
+     "rot": -3
+    },
+    {
+     "src_t": 19.05,
+     "text": "HIS FRIEND PRESSED PLAY 😳",
+     "color": "red",
+     "sfx": "oh_no",
+     "gain": 0.45,
+     "dur": 1.2,
+     "y": 0.37,
+     "rot": -3
+    },
+    {
+     "src_t": 31.9,
+     "text": "CHAT: \"STOP!!\" 🚨",
+     "color": "red",
+     "sfx": "what",
+     "gain": 0.45,
+     "dur": 1.6,
+     "y": 0.37,
+     "rot": -3
+    },
+    {
+     "src_t": 37.8,
+     "text": "PAUSED ⏸️",
+     "color": "yellow",
+     "sfx": "bloop",
+     "gain": 0.4,
+     "dur": 1.0,
+     "y": 0.37,
+     "rot": -3
+    },
+    {
+     "src_t": 39.9,
+     "text": "SLOWLY... 🎧",
+     "color": "yellow",
+     "sfx": "poink",
+     "gain": 0.4,
+     "dur": 1.5,
+     "y": 0.37,
+     "rot": -3
+    },
+    {
+     "src_t": 45.9,
+     "text": "HEADPHONES DOWN 😭",
+     "color": "yellow",
+     "sfx": "bloop",
+     "gain": 0.4,
+     "dur": 2.0,
+     "y": 0.37,
+     "rot": -3
+    },
+    {
+     "src_t": 58.3,
+     "text": "\"DON'T SHOOT, CHAT\" 🙌",
+     "color": "red",
+     "sfx": "poink",
+     "gain": 0.45,
+     "dur": 3.0,
+     "y": 0.37,
+     "rot": -3
+    }
+   ],
+   "stickers": [
+    {
+     "src_t": 0.6,
+     "emoji": "🚽",
+     "pos": [
+      0.74,
+      0.33
+     ],
+     "size": 210,
+     "dur": 1.4
+    },
+    {
+     "src_t": 19.5,
+     "emoji": "😳",
+     "pos": [
+      0.03,
+      0.33
+     ],
+     "size": 210,
+     "dur": 1.4
+    },
+    {
+     "src_t": 32.5,
+     "emoji": "🚨",
+     "pos": [
+      0.74,
+      0.33
+     ],
+     "size": 210,
+     "dur": 1.4
+    },
+    {
+     "src_t": 40.5,
+     "emoji": "🎧",
+     "pos": [
+      0.03,
+      0.33
+     ],
+     "size": 210,
+     "dur": 1.4
+    },
+    {
+     "src_t": 47.0,
+     "emoji": "😭",
+     "pos": [
+      0.74,
+      0.33
+     ],
+     "size": 210,
+     "dur": 1.4
+    },
+    {
+     "src_t": 60.8,
+     "emoji": "🙌",
+     "pos": [
+      0.03,
+      0.33
+     ],
+     "size": 210,
+     "dur": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "src_t": 59.0,
+     "type": "zoomto:0.111:0.556:2.80:3.00"
+    },
+    {
+     "src_t": 0.0,
+     "type": "zoomto:0.111:0.556:2.40:1.60"
+    },
+    {
+     "src_t": 19.2,
+     "type": "punch"
+    },
+    {
+     "src_t": 31.8,
+     "type": "zoomto:0.111:0.556:2.80:1.80"
+    },
+    {
+     "src_t": 39.8,
+     "type": "zoomto:0.111:0.556:2.60:1.70"
+    },
+    {
+     "src_t": 45.8,
+     "type": "zoomto:0.111:0.556:3.00:2.20"
+    },
+    {
+     "src_t": 58.2,
+     "type": "zoomto:0.111:0.556:3.00:4.00"
+    },
+    {
+     "src_t": 60.4,
+     "type": "shake"
+    }
+   ],
+   "sfx": [
+    {
+     "src_t": 20.0,
+     "name": "dun_dun_dunnn",
+     "gain": 0.25
+    },
+    {
+     "src_t": 33.3,
+     "name": "wrong",
+     "gain": 0.3
+    },
+    {
+     "src_t": 47.6,
+     "name": "bruh",
+     "gain": 0.35
+    },
+    {
+     "src_t": 61.8,
+     "name": "audience_laughing",
+     "gain": 0.3
+    }
+   ],
+   "bleep": [],
+   "max_len": 59,
+   "min_len": 6,
+   "max_untouched": 4.0,
+   "jump_cuts": false,
+   "teaser": [
+    59.0,
+    62.2
+   ]
+  }
+ ]
+}
