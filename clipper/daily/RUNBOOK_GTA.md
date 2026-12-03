@@ -108,11 +108,16 @@ Write `$WORK/make_day.py` like `$D/days/2026-11-25/make_m02.py` (lib.short defau
   with `python3 $Y/yt-script/hookscore.py $WORK/hooks_<k>.txt`; use the best one that still puts names first (a heuristic:
   a WEAK verdict means rewrite once, a high score is no promise). Pick moments per /yt-shorts: the span opens on a
   complete thought, has a turn, ends on a line (not a trail-off), and the last line loops into the first.
-- `zoomto(t, *FACE, z=2.2-3.0, dur=2-3)` on the reaction lines: push into whoever is talking/reacting. The core move of
-  this style; 3-6 per Short. Use `zoom=1.0` (whole picture, both cams visible) unless the cams are inside the middle.
-- Teaser of the payoff first (2.5-3 s), then the story in ranges cut tight to the dialogue (lines from the transcript), 20-35 s
-  total. Notes (they sit over the video), emojis, punch/shake on the loudest moments: something new at least every 3 s.
-- **SFX = the owner's own pack** (lib.py puts its 148 safe sounds first and maps old names via `own()`). By job: impact
+- **CALM STYLE (owner, 3 Dec: "your shorts are not good, don't make this much camera movements and sfx is very much").**
+  The streamers' own reactions are the content; the edit stays out of their way. lib.short enforces it (calm()):
+  - Framing: `hold(t, *FACE, z=1.8-2.4)` = a STILL framing on a face for the whole cut that contains t; it changes only at
+    cuts, never moves. Use it on cuts where the face cam is small; leave a cut unframed (whole picture) when the game or
+    both cams matter. At most 2 slow `zoomto` pushes per Short (capped at 1.8x), only on the single biggest reaction.
+    No shake, punch, flash or tint (dropped automatically).
+  - Teaser of the payoff first (2.5-3 s), then the story in ranges cut tight to the dialogue, 20-35 s total.
+  - At most 4 notes (silent) and 2 emoji stickers; let lines play without something new every few seconds.
+- **SFX = the owner's own pack, at most 3 per Short** (calm(): extra ones are dropped, gain <= 0.5; notes, stickers and cuts
+  make no sound; one soft whoosh into the story). Put them only on the payoff (one laugh/bruh/shock). By job: impact
   `punch`, `bamboo_hit`; fail `bruh`, `wah_wah_wah`, `fail_titanic`, `wrong`; shock `what`, `nani`, `oh_no`; laugh
   `audience_laughing`, `funny_laugh_2`, `ba_dum_tss`; suspense `dun_dun_dunnn`, `drum_roll`; win `tadaa`, `cash_register`;
   moves `whoosh_transition`, `fast_swish_transition`; notes `poink`, `bloop`. Never a sound marked "avoid" in sfx/user/index.md.

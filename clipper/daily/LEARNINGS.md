@@ -17,6 +17,9 @@ supporting. Everything not proven yet is an experiment.
 7. Kai Cenat / IShowSpeed / AMP stream moments (owner, 25 Nov), found from chat laugh/hype spikes + community clips
    (streams.py). Skip a moment that 3+ channels (or one 100k+ copy) already posted.
 8. Ad-safe only: no sexual content or nudity, real violence or slurs; bleep strong swears (lib.bleeps does it from the transcript).
+11. Owner, 3 Dec: "your shorts are not good don't make this much camera movements and sfx is very much" -> calm style:
+    still `hold` framing per cut, <= 2 slow pushes (<= 1.8x), no shake/punch/flash, <= 3 sfx, silent notes, <= 4 notes,
+    <= 2 stickers (lib.calm() enforces it). The 1 Dec Speed Short had 6 zooms at 2.6-3x, a punch, a shake and 13 sfx in 19 s.
 10. Owner, 3 Dec: "Don't make long form videos from tomorrow make 3 shorts only" -> 3 Shorts a day (11:00, 15:00, 18:00 ET),
     no long video, no thumbnail.
 9. (Paused since 3 Dec) Long videos (owner, 26 Nov): NO voiceover. Silent title card before every moment + captions, labels, slow-mo replays,

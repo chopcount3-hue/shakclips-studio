@@ -69,15 +69,19 @@ def seg_video(plan, src, a, b, out, zoom=1.0, slow=1.0, fx=(), tag=None):
     p = json.loads(sh(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'json', src]).stdout)['streams'][0]
     shakes = [t for t, k in fx if k == 'shake']; flashes = [t for t, k in fx if k == 'flash']; punches = [t for t, k in fx if k == 'punch']
     zooms = [(t, *map(float, k.split(':')[1:])) for t, k in fx if k.startswith('zoomto:')]   # (t, x, y, z, dur): x, y = 0-1 of the source
+    holds = [tuple(map(float, k.split(':')[1:])) for t, k in fx if k.startswith('hold:')]    # (x, y, z): a still framing for the whole cut
     def zchain(w, h):
         """zoom / punch-in / shake for a w x h picture"""
         c = []
-        if zooms and plan.get('layout', 'blur') == 'blur':   # push into a point (a streamer's face) and ease back out
+        if (zooms or holds) and plan.get('layout', 'blur') == 'blur':   # push into a point (a streamer's face) and ease back out
             fw, fh, yc = R.blur_geom(plan, p['width'], p['height'])
             S, CX, CY = [], [], []
-            for t0, x, y, z, dur in zooms:   # zoompan: its window can move and change size every frame (scale+crop can't)
+            if holds:     # owner, 3 Dec: less camera movement -> frame the face still for the whole cut; framing changes only at cuts
+                x, y, z = holds[0]; xc = (x * fw - (fw - w) / 2) if fw > w else ((w - fw) / 2 + x * fw); ycn = yc + y * fh
+                S, CX, CY = [f'{z - 1:.3f}'], [f'{xc - w / 2:.1f}'], [f'{ycn - h / 2:.1f}']
+            for t0, x, y, z, dur in ([] if holds else zooms):   # zoompan: its window can move and change size every frame (scale+crop can't)
                 xc = (x * fw - (fw - w) / 2) if fw > w else ((w - fw) / 2 + x * fw); ycn = yc + y * fh; t1 = t0 + dur
-                e0 = f"clip(min((it-{t0:.2f})/0.28,({t1:.2f}-it)/0.35),0,1)"; e = f"({e0}*{e0}*(3-2*{e0}))"
+                e0 = f"clip(min((it-{t0:.2f})/0.7,({t1:.2f}-it)/0.8),0,1)"; e = f"({e0}*{e0}*(3-2*{e0}))"   # slow, smooth push (owner, 3 Dec)
                 S.append(f"{z - 1:.3f}*{e}"); CX.append(f"{xc - w / 2:.1f}*{e}"); CY.append(f"{ycn - h / 2:.1f}*{e}")
             c.append(f"zoompan=z='1+{'+'.join(S)}':x='clip({w / 2}+{'+'.join(CX)}-iw/zoom/2,0,iw-iw/zoom)'"
                      f":y='clip({h / 2}+{'+'.join(CY)}-ih/zoom/2,0,ih-ih/zoom)':d=1:s={w}x{h}:fps={FPS}")
@@ -295,7 +299,7 @@ def main():
         cw.sort(key=lambda w: w['s'])
         sfx = [(to_out(float(x['src_t'])), x) for x in c.get('sfx', [])]
         sfx = [(t, x) for t, x in sfx if t is not None]
-        sfx += [(max(0, t - 0.12), {'name': 'whoosh_transition', 'gain': 0.7}) for t in trans_at]
+        sfx += [(max(0, t - 0.12), {'name': 'whoosh_transition', 'gain': float(plan.get('trans_sfx_gain', 0.7))}) for t in trans_at if float(plan.get('trans_sfx_gain', 0.7)) > 0]
         if plan.get('cut_sfx'):
             cs = plan['cut_sfx']; cuts = [t0 for _, _, t0, sp in tl if sp == 1.0 and t0 > 0.5]
             sfx += [(max(0, t - 0.05), {'name': cs['name'], 'gain': cs.get('gain', 0.35)}) for k, t in enumerate(cuts) if k % int(cs.get('every', 2)) == 0]

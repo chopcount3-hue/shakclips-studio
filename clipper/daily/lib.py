@@ -45,7 +45,7 @@ def bleeps(f, ranges):
             out.append([round(w['s'] - 0.03, 2), round(w['e'] + 0.03, 2)])
     return out
 
-def note(t, text, color='yellow', sfx='poink', gain=0.45, dur=1.5, y=0.12, rot=-3):
+def note(t, text, color='yellow', sfx=None, gain=0.45, dur=1.5, y=0.12, rot=-3):   # silent by default (owner, 3 Dec: too much sfx)
     return dict(src_t=t, text=text, color=color, sfx=own(sfx), gain=gain, dur=dur, y=y, rot=rot)
 def gif(t, name, pos=BR, size=250, dur=1.6): return dict(src_t=t, gif=G + name + '.gif', pos=pos, size=size, dur=dur)
 def emo(t, ch, pos=BR, size=210, dur=1.4): return dict(src_t=t, emoji=ch, pos=pos, size=size, dur=dur)
@@ -70,9 +70,31 @@ def streamer_name(f):
     except Exception: pass
     return f.rsplit('_', 1)[0]
 
+def hold(t, x, y, z=2.2):
+    """frame a point of the SOURCE picture (a streamer's face) still, for the whole cut that contains source time t: no
+    camera movement, the framing changes only at cuts (owner, 3 Dec). Preferred over zoomto."""
+    return {'src_t': t, 'type': f'hold:{x:.3f}:{y:.3f}:{z:.2f}'}
+
 def zoomto(t, x, y, z=1.9, dur=2.2):
     """push into a point of the SOURCE picture (x, y = 0-1, e.g. a streamer's webcam face) at source time t, hold, ease out"""
     return {'src_t': t, 'type': f'zoomto:{x:.3f}:{y:.3f}:{z:.2f}:{dur:.2f}'}
+
+CALM = dict(zooms=2, zoom_max=1.8, zoom_min_dur=2.6, hold_max=2.6, sfx=3, sfx_gain=0.5, notes=4, stickers=2)
+def calm(f, notes, stickers, fxs, sfx):
+    """owner, 3 Dec: "your shorts are not good, don't make this much camera movements and sfx is very much".
+    Enforced on every Short: at most 2 gentle face zooms (<= 1.5x, >= 2.6 s), no shake/punch/flash/tint, at most 3 sound
+    effects (gain <= 0.5), silent notes and stickers, at most 4 notes and 2 stickers. Prints what it drops."""
+    zs = [x for x in fxs if str(x.get('type', '')).startswith('zoomto:')]
+    def soft(x):
+        _, zx, zy, z, d = x['type'].split(':'); return dict(x, type=f"zoomto:{zx}:{zy}:{min(float(z), CALM['zoom_max']):.2f}:{max(float(d), CALM['zoom_min_dur']):.2f}")
+    keep_z = [soft(x) for x in zs[:CALM['zooms']]]
+    hs = [x for x in fxs if str(x.get('type', '')).startswith('hold:')]
+    keep_z += [dict(x, type=':'.join(x['type'].split(':')[:3] + [f"{min(float(x['type'].split(':')[3]), CALM['hold_max']):.2f}"])) for x in hs]
+    quiet = lambda L: [{k: v for k, v in x.items() if k not in ('sfx', 'gain')} if isinstance(x, dict) else x for x in L]
+    sfx = [dict(x, gain=min(float(x.get('gain', 0.5)), CALM['sfx_gain'])) if isinstance(x, dict) else x for x in list(sfx)[:CALM['sfx']]]
+    dropped = (len(zs) - len(keep_z) + len(hs), len(fxs) - len(zs) - len(hs), max(0, len(notes) - CALM['notes']), max(0, len(stickers) - CALM['stickers']))
+    if any(dropped): print(f'[{f}] calm style dropped: {dropped[0]} zooms, {dropped[1]} shake/punch/flash, {dropped[2]} notes, {dropped[3]} stickers')
+    return quiet(notes[:CALM['notes']]), quiet(stickers[:CALM['stickers']]), keep_z, sfx
 
 def short(f, title, hook, ranges, notes, stickers, fxs, box=None, teaser=None, music=None, sfx=(), extra_bleep=(), rep=None, frame=False, context=None, zoom=1.0, **k):
     """one Short from clip f. box = key in $WORK/boxes.json ({"top": [x,y,w,h] webcam, "bottom": [x,y,w,h] game, 1920x1080
@@ -88,8 +110,7 @@ def short(f, title, hook, ranges, notes, stickers, fxs, box=None, teaser=None, m
     b = boxes().get(box) if box else None
     p = {'source': HQ + f + '.mp4', 'transcript': fixed(f, rep), 'asr': '', 'min_word_prob': 0.5, 'min_narration': 0,
          'cap_mode': 'single', 'cap_size': 132, 'cap_colors': COLS, 'hook_size': 80, 'note_size': 92,
-         'sfx_dirs': SFX_DIRS,
-         'cut_sfx': {'name': 'swipe_swoosh_transition', 'gain': 0.22, 'every': 3}}
+         'sfx_dirs': SFX_DIRS, 'trans_sfx_gain': 0.25}          # no whoosh on cuts; a soft one into the story
     if b and frame is True:   # old branded Shak Replay frame (only when asked)
         import frame_style as FS
         login = f.rsplit('_', 1)[0]; name = streamer_name(f)
@@ -104,8 +125,9 @@ def short(f, title, hook, ranges, notes, stickers, fxs, box=None, teaser=None, m
         if tb: p['title_png'] = TB.make(tb, bottom=yc - 26); hook = ''
         notes = [dict(n, y=0.37) if abs(n.get('y', 0.12) - 0.12) < 1e-6 else n for n in notes]   # notes over the video, not the title
     if music: p['music'] = {'file': BGM + music[0], 'gain': music[1], 'from': music[2]}
+    notes, stickers, fxs, sfx = calm(f, notes, stickers, fxs, sfx)
     c = dict(title=title, hook=hook, ranges=ranges, notes=notes, stickers=stickers, fx=fxs, sfx=[dict(x, name=own(x['name'])) if isinstance(x, dict) and 'name' in x else x for x in sfx],
-             bleep=bleeps(f, ranges) + list(extra_bleep), max_len=59, min_len=6, max_untouched=4.0, jump_cuts=False, **k)
+             bleep=bleeps(f, ranges) + list(extra_bleep), max_len=59, min_len=6, max_untouched=12.0, jump_cuts=False, **k)
     if teaser: c['teaser'] = teaser
     p['clips'] = [c]; return p
 
