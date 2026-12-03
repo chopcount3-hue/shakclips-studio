@@ -17,7 +17,9 @@ supporting. Everything not proven yet is an experiment.
 7. Kai Cenat / IShowSpeed / AMP stream moments (owner, 25 Nov), found from chat laugh/hype spikes + community clips
    (streams.py). Skip a moment that 3+ channels (or one 100k+ copy) already posted.
 8. Ad-safe only: no sexual content or nudity, real violence or slurs; bleep strong swears (lib.bleeps does it from the transcript).
-9. Long videos (owner, 26 Nov): NO voiceover. Silent title card before every moment + captions, labels, slow-mo replays,
+10. Owner, 3 Dec: "Don't make long form videos from tomorrow make 3 shorts only" -> 3 Shorts a day (11:00, 15:00, 18:00 ET),
+    no long video, no thumbnail.
+9. (Paused since 3 Dec) Long videos (owner, 26 Nov): NO voiceover. Silent title card before every moment + captions, labels, slow-mo replays,
    flash/shake, owner SFX, music bed (RUNBOOK step 6). Thumbnails: 'scene' style in 4K (thumb_scene.py --4k, step 6b).
 10. Speed first (29 Nov, confirmed 1 Dec with 5 videos): Speed-centred moments are the only breakouts, with or without Kai
    (speed_crash 16,000 @88 h, speed_ending 11,000 @40 h and speed_car 6,900 @33 h = Speed SOLO, speed_save 3,000);

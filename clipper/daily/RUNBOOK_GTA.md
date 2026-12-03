@@ -1,4 +1,8 @@
-# Shak Replay daily run – STREAM MOMENTS of Kai Cenat, IShowSpeed & AMP (2 Shorts + 1 long video, US audience)
+# Shak Replay daily run – STREAM MOMENTS of Kai Cenat, IShowSpeed & AMP (3 Shorts a day, US audience)
+
+**3 Dec change (owner: "Don't make long form videos from tomorrow make 3 shorts only").** Every day is **3 Shorts and
+no long video**. Steps 6 and 6b (long video, thumbnail) are PAUSED: skip them, make no thumbnail, and pick no long-video
+moments. Use the 3rd upload for a 3rd Short. Spread the 3 Shorts over different moments (two streamers if the streams allow).
 
 **25 Nov change (owner: "don't only post GTA6 videos ... clip the videos from Kai Cenat and IShowSpeed marathon type,
 mafia[thon] type, AMP type streams. See the chat hypes and best moments ... make long form and short form videos", "fuck
@@ -10,11 +14,11 @@ pushes into the streamers' faces on reactions (no branded frame). Never make "GT
 the game is just what they happened to be playing.
 
 **Upload limit:** vidIQ's FREE plan allows **3 YouTube uploads per day**, and the count resets at 08:00 UTC. So every day
-is **2 Shorts + 1 long video** (owner's choice, 21 Nov). **Backlog first:** any row in posts.csv whose url starts
+is **3 Shorts** (owner's choice, 3 Dec; before that 2 Shorts + 1 long). **Backlog first:** any row in posts.csv whose url starts
 "NOT UPLOADED" is a finished vidIQ draft (postId in the row); a row whose url starts "READY " is a finished file at the URL
-after it (upload it with its row's title; description per step 7). Publish those first: at most 2 Shorts + 1 long per day
-in total, oldest first. Make new videos only for the slots the backlog leaves empty (for example, a backlog of 2 Shorts
-means make only the long video today). If a publish still fails with the daily-limit error, leave the row as NOT UPLOADED
+after it (upload it with its row's title; description per step 7). Publish those first: at most 3 Shorts per day
+in total, oldest first (an old long-video backlog row is dropped, not posted). Make new Shorts only for the slots the
+backlog leaves empty (for example, a backlog of 2 Shorts means make 1 new Short today). If a publish still fails with the daily-limit error, leave the row as NOT UPLOADED
 for tomorrow and say so in the report.
 **Standing approval:** the owner approved fully automatic publishing. A video that passes the checks is published right
 away. Never leave a passing video as a draft waiting for approval.
@@ -76,7 +80,7 @@ he's on call with Kai. Rakai and Duke Dennis aren't on Twitch. Fallback if no VO
 `shorts_creators.txt` (7-day lookback), any game or IRL.
 
 ## 3. Choose (Read every `$WORK/sheets/<name>.jpg` AND `$WORK/tx/<name>.txt`)
-Pick the 2 Short moments + 6-9 long-video moments.
+Pick the 3 Short moments (no long-video moments: long videos are paused since 3 Dec).
 - Best moments are funny or dramatic for PEOPLE: rage, roasts, arguments, a streamer losing it, fails, wins, pranks, a
   guest saying something wild, chat going crazy. Prefer back-and-forth between two creators (Kai vs Speed) and clear
   payoffs. The transcript must make sense without seeing the whole stream.
@@ -88,7 +92,7 @@ Pick the 2 Short moments + 6-9 long-video moments.
 - **Copy check:** vidiq_youtube_search (or the yt-dlp search above) "<streamer> <2-3 key words>" (last 3 days). If 3+ channels or one 100k+ copy already
   posted this moment, take another. (If vidIQ has no credits, note "copy check skipped" and favour less-clipped moments:
   windows with high chat scores but few community clips.)
-- Long video title: vidiq_keyword_research on 3-5 phrases ("kai cenat funniest moments", "kai cenat and speed", "kai cenat
+- (Paused with the long videos) Long video title: vidiq_keyword_research on 3-5 phrases ("kai cenat funniest moments", "kai cenat and speed", "kai cenat
   mafiathon highlights", "speed rage", ...) when credits allow; build the title around real search phrases + names.
 
 ## 4. Face positions (for the face zooms)
@@ -115,14 +119,14 @@ Write `$WORK/make_day.py` like `$D/days/2026-11-25/make_m02.py` (lib.short defau
 - Music bed from `clipper/bgm/<mood>/` at gain 0.05-0.08 (dialogue must stay clear). Strong swears are bleeped automatically
   from the transcript (lib.bleeps); check the transcript for any slur and add it to `extra_bleep`.
 ```bash
-python3 $WORK/make_day.py && bash $D/render_shorts.sh k1 k2      # every line must end "-> PASS"
+python3 $WORK/make_day.py && bash $D/render_shorts.sh k1 k2 k3   # 3 Shorts; every line must end "-> PASS"
 # changed pull.py / avsync.py / edit.py / render.py today? first: python3 $D/av_sync_test.py   (must print PASS: picture/sound sync)
 for k in k1 k2; do f=$(ls $WORK/shorts/$k/*.mp4 | head -1); ffmpeg -v error -y -i "$f" -vf "fps=8/$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"),scale=270:-1,tile=8x1" -frames:v 1 $WORK/review_$k.jpg; done
 ```
 Read every review sheet: the title box reads well, the zooms land on the right face (not chat or a corner), captions
 readable, no slur text on screen, nothing sexual. Fix and re-render; write each defect + fix into LEARNINGS.md "Craft notes".
 
-## 6. Long video (6-9 min, "Top 10" countdown, NO voiceover)
+## 6. Long video (PAUSED since 3 Dec: owner wants 3 Shorts only. Skip this step.)
 **Owner, 26 Nov: "skip the voice over to make the videos feel good and real, but make it so we don't get copyright or
 reused content".** No Kokoro narration. The video stays transformative through editing: a title card before every moment,
 captions, streamer labels, slow-mo replays of each punchline, flash/shake hits, the owner's SFX and a music bed.
@@ -143,7 +147,7 @@ First `python3 $D/bleep_clips.py <the long video's clips>` (longform.py does not
 6. **yt-agent /yt-chapters:** chapters from the card times in the timeline: first 00:00, at least 3, each at least 10 s (or
    YouTube ignores the whole list). Title each as the promise of that section in 3-5 words ("#1 · Kai Loses $524K").
 
-## 6b. Thumbnails (long videos only)
+## 6b. Thumbnails (long videos only; PAUSED with them since 3 Dec. Skip.)
 **DEFAULT STYLE since 26 Nov, "scene" (owner sent the viral "Top 10 FUNNIEST IShowSpeed Moments" thumbnails: "make
 thumbnails like this"):** one huge cinematic action frame + a big red arrow on the action + the streamer's real shocked
 face cut out on the side, no text. 4K (YouTube recommends 3840x2160):
@@ -179,9 +183,9 @@ Example spec: `days/2026-11-26/thumbs/SptxAKRE5Pk.json` (live video SptxAKRE5Pk)
 
 ## 7. Post (vidIQ) – US peak times
 ```bash
-python3 $D/slots.py        # 2 Short slots (11:00, 18:00 ET) + 1 long slot (15:00 ET) -> UTC; past slots roll to tomorrow
-cp today's new Shorts, long_fit.mp4 and the long video's thumbnail (sr_<date>_long_thumb_phone.jpg) to $WORK/up/ with simple names (sr_<date>_s1.mp4 ... sr_<date>_long.mp4)
-bash $D/host.sh $WORK/up/*      # ONE call with ALL files (videos + long thumbnail) (each call force-replaces the branch) -> public URLs
+python3 $D/slots.py        # 3 Short slots (11:00, 15:00, 18:00 ET) -> UTC; past slots roll to tomorrow
+cp today's 3 new Shorts to $WORK/up/ with simple names (sr_<date>_s1.mp4, sr_<date>_s2.mp4, sr_<date>_s3.mp4)
+bash $D/host.sh $WORK/up/*      # ONE call with ALL 3 files (each call force-replaces the branch) -> public URLs
 ```
 For each file, in slot order: vidiq_video_upload(url) and wait until it's ready -> vidiq_social_post_draft_create with one
 YOUTUBE destination (platformAccountId UCgOUG3BF0gV_RBMX8pb3ceQ): title, description, tags, categoryId 20, madeForKids false,
@@ -221,7 +225,7 @@ vidiq_social_post_publish -> poll vidiq_social_post_status until it has a postUr
 ## 9. Self-review and commit
 Re-read LEARNINGS.md: today's log entry says what was posted, the experiment, and 1-2 things to try tomorrow.
 ```bash
-git add clipper/daily && git commit -qm "Shak Replay <date>: 2 Shorts + long, learnings" && git pull -q --rebase && git push -q origin gta-clipper
+git add clipper/daily && git commit -qm "Shak Replay <date>: 3 Shorts, learnings" && git pull -q --rebase && git push -q origin gta-clipper
 ```
 Commit messages end with the attribution lines your session's system reminder gives (if any).
 
