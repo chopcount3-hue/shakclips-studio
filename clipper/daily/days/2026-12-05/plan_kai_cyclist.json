@@ -1,0 +1,180 @@
+{
+ "source": "/home/claude/gtaday/clips/kaix_m07.mp4",
+ "transcript": "/home/claude/gtaday/tx/kaix_m07.fixed.json",
+ "asr": "",
+ "min_word_prob": 0.5,
+ "min_narration": 0,
+ "cap_mode": "single",
+ "cap_size": 132,
+ "cap_colors": {
+  "OH": "yellow",
+  "MY": "yellow",
+  "GOSH": "yellow",
+  "GOD": "yellow",
+  "WOW": "yellow",
+  "BRO": "yellow",
+  "CHAT": "yellow",
+  "WAIT": "yellow",
+  "WHAT": "yellow",
+  "YO": "yellow",
+  "HOLY": "yellow",
+  "BRUH": "yellow",
+  "HUH": "yellow",
+  "GTA": "green",
+  "SIX": "green",
+  "6": "green",
+  "VI": "green",
+  "GOOD": "green",
+  "INSANE": "green",
+  "CRAZY": "green",
+  "PLAYING": "green",
+  "GAME": "green",
+  "FINALLY": "green",
+  "YES": "green",
+  "GRAPHICS": "green",
+  "BEAUTIFUL": "green",
+  "GO": "green",
+  "FIRE": "green",
+  "REAL": "green",
+  "WE": "green",
+  "W": "green",
+  "NO": "red",
+  "NAH": "red",
+  "CAN'T": "red",
+  "PLEASE": "red",
+  "STOP": "red",
+  "RUN": "red",
+  "COPS": "red",
+  "POLICE": "red",
+  "DEAD": "red",
+  "DIED": "red"
+ },
+ "hook_size": 80,
+ "note_size": 92,
+ "sfx_dirs": [
+  "/home/claude/gtaday/sfx_user_safe",
+  "/home/claude/studio/clipper/sfx/made",
+  "/home/claude/studio/clipper/sfx/drive",
+  "/home/claude/studio/clipper/sfx/cc0"
+ ],
+ "trans_sfx_gain": 0.25,
+ "layout": "blur",
+ "zoom": 1.0,
+ "title_png": "/home/claude/gtaday/titles/title_5a769a2fa6.png",
+ "music": {
+  "file": "/home/claude/studio/clipper/bgm/funny/sneaky_snitch.mp3",
+  "gain": 0.06,
+  "from": 0
+ },
+ "clips": [
+  {
+   "title": "Kai Cenat Had 1 Cyclist Yelling at Him 🚲 #kaicenat #shorts",
+   "hook": "",
+   "ranges": [
+    [
+     16.0,
+     22.0
+    ],
+    [
+     27.6,
+     31.8
+    ],
+    [
+     37.9,
+     43.2
+    ],
+    [
+     47.4,
+     49.2
+    ],
+    [
+     57.5,
+     63.0
+    ],
+    [
+     76.2,
+     82.1
+    ]
+   ],
+   "notes": [
+    {
+     "src_t": 16.1,
+     "text": "HE WANTED MORE SPACE 🚲",
+     "color": "yellow",
+     "dur": 1.8,
+     "y": 0.37,
+     "rot": -3
+    },
+    {
+     "src_t": 38.0,
+     "text": "HE HAS A LAWYER?? ⚖️",
+     "color": "yellow",
+     "dur": 2.0,
+     "y": 0.37,
+     "rot": -3
+    },
+    {
+     "src_t": 57.6,
+     "text": "KAI WENT BACK FOR HIM 😭",
+     "color": "red",
+     "dur": 2.0,
+     "y": 0.37,
+     "rot": -3
+    }
+   ],
+   "stickers": [
+    {
+     "src_t": 61.5,
+     "emoji": "💀",
+     "pos": [
+      0.74,
+      0.33
+     ],
+     "size": 210,
+     "dur": 1.4
+    },
+    {
+     "src_t": 80.5,
+     "emoji": "😭",
+     "pos": [
+      0.03,
+      0.33
+     ],
+     "size": 210,
+     "dur": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "src_t": 79.6,
+     "type": "zoomto:0.077:0.450:1.80:2.60"
+    },
+    {
+     "src_t": 78.0,
+     "type": "hold:0.077:0.450:2.40"
+    }
+   ],
+   "sfx": [
+    {
+     "src_t": 61.0,
+     "name": "bruh",
+     "gain": 0.35
+    },
+    {
+     "src_t": 81.5,
+     "name": "audience_laughing",
+     "gain": 0.3
+    }
+   ],
+   "bleep": [],
+   "max_len": 59,
+   "min_len": 6,
+   "max_untouched": 12.0,
+   "jump_cuts": false,
+   "teaser": [
+    59.6,
+    62.6
+   ]
+  }
+ ]
+}
