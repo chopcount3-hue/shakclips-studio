@@ -1,0 +1,62 @@
+
+  127 videos across 6 channels, outliers at 2.0x or better
+
+    238.10x  15,000,000  vs    63,000 median   NeverMissClip          Speed & Kai Cenat Most Viewed 20 Vs 1 Clips
+            The Comparison
+    137.88x  9,100,000  vs    66,000 median   SpeedUniverse          Bro Eats Anything 😭😂
+            Unclassified
+    104.76x  6,600,000  vs    63,000 median   NeverMissClip          Ranking Tota Most Popular Clips Ever
+            Unclassified
+    68.25x  4,300,000  vs    63,000 median   NeverMissClip          IShowSpeed And His Mom Saddest Moments
+            Unclassified
+    52.17x  2,400,000  vs    46,000 median   SIGMA SPEEDY           Bro met MESSI everywhere 💀 #ishowspeed
+            Unclassified
+    33.00x     33,000  vs     1,000 median   SpeedClipsTV           ISHOWSPEED REACT TO CALISTHENIC STRENGTH 💪
+            Unclassified
+    17.12x    959,000  vs    56,000 median   Concludely             Blueface Crashed out on Ashley after finding out she
+            Unclassified
+     9.20x      9,200  vs     1,000 median   SpeedClipsTV           Throwback to IShowSpeed Hilarious Jumpscare🤣 #IShowS
+            Unclassified
+     9.13x    420,000  vs    46,000 median   SIGMA SPEEDY           Bro won Accidentally 💀 #ishowspeed
+            Unclassified
+     7.00x      7,000  vs     1,000 median   SpeedClipsTV           IShowSpeed React to Man Utd defeat to Asean All star
+            Unclassified
+     6.67x    307,000  vs    46,000 median   SIGMA SPEEDY           Bro tried race Speed 💀 #ishowspeed
+            Unclassified
+     6.21x    348,000  vs    56,000 median   Concludely             Blueface got a girl KICKED out the Club after she sh
+            Unclassified
+     5.60x      5,600  vs     1,000 median   SpeedClipsTV           Magician Gifted Speed A Ronaldo Card🔥 #ishowspeed #s
+            Unclassified
+     4.09x    188,000  vs    46,000 median   SIGMA SPEEDY           Jamal tries to mess with Rudy 😂 #ishowspeed
+            Unclassified
+     4.02x    185,000  vs    46,000 median   SIGMA SPEEDY           SPEED Siu is different 🥶 #ishowspeed
+            Unclassified
+     3.78x    174,000  vs    46,000 median   SIGMA SPEEDY           SPEED real height got exposed 💀 #ishowspeed
+            Unclassified
+     3.40x      3,400  vs     1,000 median   SpeedClipsTV           IShowSpeed Reaction to Jynxi Messi skin on Fortnite😂
+            Unclassified
+     2.88x    190,000  vs    66,000 median   SpeedUniverse          Unc Scared Rudiger 😂😭
+            Unclassified
+     2.76x    174,000  vs    63,000 median   NeverMissClip          IShowSpeed Most Viewed Clips With Footballers
+            Unclassified
+     2.61x    146,000  vs    56,000 median   Concludely             Blueface couldn’t believe Ashley has her Ex BF NFL R
+            Unclassified
+     2.60x      2,600  vs     1,000 median   SpeedClipsTV           Speed Went inside a Ballon 🤣🤣 #IShowSpeed #Ballon #f
+            Unclassified
+     2.50x    165,000  vs    66,000 median   SpeedUniverse          They are NOT beating Minecraft.. 💀
+            Unclassified
+     2.46x    113,000  vs    46,000 median   SIGMA SPEEDY           bro went off script 😂 #ishowspeed
+            Unclassified
+     2.43x    153,000  vs    63,000 median   NeverMissClip          Ranking Worst Influencer Boxing Fights
+            Unclassified
+     2.27x    150,000  vs    66,000 median   SpeedUniverse          Speed Trolls Kai Cenat 😂
+            Unclassified
+
+  skipped 1 channel(s) with under 4 videos collected - a median off one or
+  two videos is not a median: treyy live (2)
+
+  formulas among the outliers
+    24x  Unclassified
+     1x  The Comparison
+     1x  The Question
+

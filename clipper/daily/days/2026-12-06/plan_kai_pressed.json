@@ -1,0 +1,166 @@
+{
+ "source": "/home/claude/gtaday/clips/kaicenat_m09.mp4",
+ "transcript": "/home/claude/gtaday/tx/kaicenat_m09.fixed.json",
+ "asr": "",
+ "min_word_prob": 0.5,
+ "min_narration": 0,
+ "cap_mode": "single",
+ "cap_size": 132,
+ "cap_colors": {
+  "OH": "yellow",
+  "MY": "yellow",
+  "GOSH": "yellow",
+  "GOD": "yellow",
+  "WOW": "yellow",
+  "BRO": "yellow",
+  "CHAT": "yellow",
+  "WAIT": "yellow",
+  "WHAT": "yellow",
+  "YO": "yellow",
+  "HOLY": "yellow",
+  "BRUH": "yellow",
+  "HUH": "yellow",
+  "GTA": "green",
+  "SIX": "green",
+  "6": "green",
+  "VI": "green",
+  "GOOD": "green",
+  "INSANE": "green",
+  "CRAZY": "green",
+  "PLAYING": "green",
+  "GAME": "green",
+  "FINALLY": "green",
+  "YES": "green",
+  "GRAPHICS": "green",
+  "BEAUTIFUL": "green",
+  "GO": "green",
+  "FIRE": "green",
+  "REAL": "green",
+  "WE": "green",
+  "W": "green",
+  "NO": "red",
+  "NAH": "red",
+  "CAN'T": "red",
+  "PLEASE": "red",
+  "STOP": "red",
+  "RUN": "red",
+  "COPS": "red",
+  "POLICE": "red",
+  "DEAD": "red",
+  "DIED": "red"
+ },
+ "hook_size": 80,
+ "note_size": 92,
+ "sfx_dirs": [
+  "/home/claude/gtaday/sfx_user_safe",
+  "/home/claude/studio/clipper/sfx/made",
+  "/home/claude/studio/clipper/sfx/drive",
+  "/home/claude/studio/clipper/sfx/cc0"
+ ],
+ "trans_sfx_gain": 0.25,
+ "layout": "blur",
+ "zoom": 1.2,
+ "title_png": "/home/claude/gtaday/titles/title_8a6b1ef934.png",
+ "music": {
+  "file": "/home/claude/studio/clipper/bgm/funny/run_amok.mp3",
+  "gain": 0.06,
+  "from": 0
+ },
+ "clips": [
+  {
+   "title": "Kai Cenat Didn't Expect 1 Phone Call 😭 #kaicenat #shorts",
+   "hook": "",
+   "ranges": [
+    [
+     0.6,
+     4.4
+    ],
+    [
+     14.1,
+     17.8
+    ],
+    [
+     29.2,
+     31.7
+    ],
+    [
+     32.6,
+     36.2
+    ],
+    [
+     37.4,
+     39.2
+    ],
+    [
+     40.0,
+     44.95
+    ],
+    [
+     55.6,
+     58.0
+    ],
+    [
+     70.9,
+     72.5
+    ]
+   ],
+   "notes": [
+    {
+     "src_t": 0.7,
+     "text": "THE SHOW WAS 5 MINUTES ⏱️",
+     "color": "yellow",
+     "dur": 1.8,
+     "y": 0.37,
+     "rot": -3
+    },
+    {
+     "src_t": 37.5,
+     "text": "INCOMING CALL 📞",
+     "color": "red",
+     "dur": 1.6,
+     "y": 0.37,
+     "rot": -3
+    }
+   ],
+   "stickers": [
+    {
+     "src_t": 57.0,
+     "emoji": "😭",
+     "pos": [
+      0.74,
+      0.33
+     ],
+     "size": 210,
+     "dur": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "src_t": 55.7,
+     "type": "zoomto:0.500:0.480:1.50:2.60"
+    }
+   ],
+   "sfx": [
+    {
+     "src_t": 44.6,
+     "name": "oh_no",
+     "gain": 0.35
+    },
+    {
+     "src_t": 71.5,
+     "name": "audience_laughing",
+     "gain": 0.3
+    }
+   ],
+   "bleep": [],
+   "max_len": 59,
+   "min_len": 6,
+   "max_untouched": 12.0,
+   "jump_cuts": false,
+   "teaser": [
+    55.6,
+    58.0
+   ]
+  }
+ ]
+}
