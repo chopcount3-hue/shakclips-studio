@@ -1,0 +1,157 @@
+{
+ "source": "/home/claude/gtaday/clips/ishowspeed_m01.mp4",
+ "transcript": "/home/claude/gtaday/tx/ishowspeed_m01.fixed.json",
+ "asr": "",
+ "min_word_prob": 0.5,
+ "min_narration": 0,
+ "cap_mode": "single",
+ "cap_size": 132,
+ "cap_colors": {
+  "OH": "yellow",
+  "MY": "yellow",
+  "GOSH": "yellow",
+  "GOD": "yellow",
+  "WOW": "yellow",
+  "BRO": "yellow",
+  "CHAT": "yellow",
+  "WAIT": "yellow",
+  "WHAT": "yellow",
+  "YO": "yellow",
+  "HOLY": "yellow",
+  "BRUH": "yellow",
+  "HUH": "yellow",
+  "GTA": "green",
+  "SIX": "green",
+  "6": "green",
+  "VI": "green",
+  "GOOD": "green",
+  "INSANE": "green",
+  "CRAZY": "green",
+  "PLAYING": "green",
+  "GAME": "green",
+  "FINALLY": "green",
+  "YES": "green",
+  "GRAPHICS": "green",
+  "BEAUTIFUL": "green",
+  "GO": "green",
+  "FIRE": "green",
+  "REAL": "green",
+  "WE": "green",
+  "W": "green",
+  "NO": "red",
+  "NAH": "red",
+  "CAN'T": "red",
+  "PLEASE": "red",
+  "STOP": "red",
+  "RUN": "red",
+  "COPS": "red",
+  "POLICE": "red",
+  "DEAD": "red",
+  "DIED": "red"
+ },
+ "hook_size": 80,
+ "note_size": 92,
+ "sfx_dirs": [
+  "/home/claude/gtaday/sfx_user_safe",
+  "/home/claude/studio/clipper/sfx/made",
+  "/home/claude/studio/clipper/sfx/drive",
+  "/home/claude/studio/clipper/sfx/cc0"
+ ],
+ "trans_sfx_gain": 0.25,
+ "layout": "blur",
+ "zoom": 1.2,
+ "title_png": "/home/claude/gtaday/titles/title_d459ce6199.png",
+ "music": {
+  "file": "/home/claude/studio/clipper/bgm/mystery/investigations.mp3",
+  "gain": 0.06,
+  "from": 0
+ },
+ "clips": [
+  {
+   "title": "Speed Heard 1 Story and Wanted OUT 😭 #ishowspeed #shorts",
+   "hook": "",
+   "ranges": [
+    [
+     3.7,
+     6.1
+    ],
+    [
+     13.9,
+     21.2
+    ],
+    [
+     23.3,
+     25.5
+    ],
+    [
+     27.5,
+     28.2
+    ],
+    [
+     77.7,
+     87.6
+    ]
+   ],
+   "notes": [
+    {
+     "src_t": 3.8,
+     "text": "THE HOUSE TOUR 🏚️",
+     "color": "yellow",
+     "dur": 1.6,
+     "y": 0.37,
+     "rot": -3
+    },
+    {
+     "src_t": 23.4,
+     "text": "HE WANTS OUT 🏃",
+     "color": "red",
+     "dur": 1.4,
+     "y": 0.37,
+     "rot": -3
+    },
+    {
+     "src_t": 81.8,
+     "text": "\"VIOLENT\"?? 😳",
+     "color": "yellow",
+     "dur": 1.4,
+     "y": 0.37,
+     "rot": -3
+    }
+   ],
+   "stickers": [
+    {
+     "src_t": 27.6,
+     "emoji": "😭",
+     "pos": [
+      0.74,
+      0.33
+     ],
+     "size": 210,
+     "dur": 1.4
+    }
+   ],
+   "fx": [],
+   "sfx": [
+    {
+     "src_t": 78.8,
+     "name": "dun_dun_dunnn",
+     "gain": 0.3
+    },
+    {
+     "src_t": 27.7,
+     "name": "bruh",
+     "gain": 0.35
+    }
+   ],
+   "bleep": [],
+   "max_len": 59,
+   "min_len": 6,
+   "max_untouched": 12.0,
+   "jump_cuts": false,
+   "teaser": [
+    23.3,
+    25.5
+   ]
+  }
+ ]
+}
