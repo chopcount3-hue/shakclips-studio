@@ -86,6 +86,8 @@ Pick the 3 Short moments (no long-video moments: long videos are paused since 3 
   payoffs. The transcript must make sense without seeing the whole stream.
 - Reject: sexual content/nudity (in-game or IRL), slurs on screen or unbleepable, real violence, someone's private info,
   minors in a compromising spot, Cristiano Ronaldo content, long silence, menus/loading.
+- **10 Dec: yt-dlp flat listings lost view counts and ytsearch returns nothing.** Use `python3 $D/yt_free.py stats UCgOUG3BF0gV_RBMX8pb3ceQ`
+  (RSS feed: exact views + likes of the last 15 uploads) and `python3 $D/yt_free.py search "<q>" --n 10` (results page, Shorts with views).
 - **vidIQ credits are 0 until 18 Dec** (uploads/publish are free). Free fallbacks the 24-25 Nov runs proved: view counts from
   the yt-dlp FLAT channel listing (`yt-dlp --flat-playlist -J https://www.youtube.com/channel/UCgOUG3BF0gV_RBMX8pb3ceQ/shorts`
   and `/videos`); copy checks from `yt-dlp --flat-playlist -J "ytsearch20:<query>"` (titles, no counts).

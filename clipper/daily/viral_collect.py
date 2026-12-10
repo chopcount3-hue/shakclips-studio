@@ -22,4 +22,18 @@ for cu, cn in chans[:nch]:
     ents = [e for e in (ytj('--playlist-end', str(per), f'{cu}/{kind}').get('entries') or []) if e.get('view_count')]
     rows += [{'channel': cn, 'title': e.get('title'), 'views': e['view_count'], 'url': e.get('url'), 'duration': e.get('duration')} for e in ents]
     print(f'{cn}: {len(ents)} {kind}', file=sys.stderr)
+if not rows:  # 10 Dec: yt-dlp search/listings lost views -> results page for channels + RSS feed (last 15, exact views)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import yt_free
+    seen = {}
+    for q in queries:
+        for e in yt_free.search(q):
+            if e['channel_id'] and e['channel'] not in ('Kai Cenat', 'IShowSpeed') and e['channel_id'] not in seen: seen[e['channel_id']] = e['channel']
+    for h in ('SpeedUniverse', 'SpeedClipsTV', 'NeverMissClip', 'AMPYRG', 'Concludely'):  # niche channels of earlier runs
+        try: seen.setdefault(yt_free.channel_id(h), h)
+        except Exception: pass
+    for cid, cn in list(seen.items())[:nch + 5]:
+        try: ents = yt_free.channel_rss(cid)
+        except Exception: continue
+        rows += [{'channel': cn, 'title': e['title'], 'views': e['views'], 'url': e['url'], 'duration': None} for e in ents if e['views']]
+        print(f'{cn}: {len(ents)} uploads (RSS)', file=sys.stderr)
 json.dump(rows, open(out, 'w'), indent=1); print(out, len(rows), 'videos from', min(nch, len(chans)), 'channels')
