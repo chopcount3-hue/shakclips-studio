@@ -1,0 +1,142 @@
+{
+ "source": "/home/claude/gtaday/clips/agw_m15.mp4",
+ "transcript": "/home/claude/gtaday/tx/agw_m15.fixed.json",
+ "asr": "",
+ "min_word_prob": 0.5,
+ "min_narration": 0,
+ "cap_mode": "single",
+ "cap_size": 132,
+ "cap_colors": {
+  "OH": "yellow",
+  "MY": "yellow",
+  "GOSH": "yellow",
+  "GOD": "yellow",
+  "WOW": "yellow",
+  "BRO": "yellow",
+  "CHAT": "yellow",
+  "WAIT": "yellow",
+  "WHAT": "yellow",
+  "YO": "yellow",
+  "HOLY": "yellow",
+  "BRUH": "yellow",
+  "HUH": "yellow",
+  "GTA": "green",
+  "SIX": "green",
+  "6": "green",
+  "VI": "green",
+  "GOOD": "green",
+  "INSANE": "green",
+  "CRAZY": "green",
+  "PLAYING": "green",
+  "GAME": "green",
+  "FINALLY": "green",
+  "YES": "green",
+  "GRAPHICS": "green",
+  "BEAUTIFUL": "green",
+  "GO": "green",
+  "FIRE": "green",
+  "REAL": "green",
+  "WE": "green",
+  "W": "green",
+  "NO": "red",
+  "NAH": "red",
+  "CAN'T": "red",
+  "PLEASE": "red",
+  "STOP": "red",
+  "RUN": "red",
+  "COPS": "red",
+  "POLICE": "red",
+  "DEAD": "red",
+  "DIED": "red"
+ },
+ "hook_size": 80,
+ "note_size": 92,
+ "sfx_dirs": [
+  "/home/claude/gtaday/sfx_user_safe",
+  "/home/claude/studio/clipper/sfx/made",
+  "/home/claude/studio/clipper/sfx/drive",
+  "/home/claude/studio/clipper/sfx/cc0"
+ ],
+ "trans_sfx_gain": 0.25,
+ "layout": "blur",
+ "zoom": 1.0,
+ "title_png": "/home/claude/gtaday/titles/title_5b4ec0d601.png",
+ "music": {
+  "file": "/home/claude/studio/clipper/bgm/funny/run_amok.mp3",
+  "gain": 0.06,
+  "from": 0
+ },
+ "clips": [
+  {
+   "title": "Ray Took Agent00's New Van on Stream 😭 #agent00 #ray #shorts",
+   "hook": "",
+   "ranges": [
+    [
+     27.4,
+     31.0
+    ],
+    [
+     44.0,
+     50.0
+    ],
+    [
+     65.3,
+     70.1
+    ]
+   ],
+   "notes": [
+    {
+     "src_t": 27.5,
+     "text": "AGENT'S NEW VAN 🚐",
+     "color": "yellow",
+     "dur": 1.5,
+     "y": 0.37,
+     "rot": -3
+    },
+    {
+     "src_t": 44.1,
+     "text": "RAY IS LIVE IN IT 😭",
+     "color": "red",
+     "dur": 1.6,
+     "y": 0.37,
+     "rot": -3
+    },
+    {
+     "src_t": 65.4,
+     "text": "NO SECOND CAR 💀",
+     "color": "yellow",
+     "dur": 1.4,
+     "y": 0.37,
+     "rot": -3
+    }
+   ],
+   "stickers": [],
+   "fx": [
+    {
+     "src_t": 29.0,
+     "type": "hold:0.854:0.790:2.40"
+    },
+    {
+     "src_t": 67.0,
+     "type": "hold:0.854:0.790:2.40"
+    }
+   ],
+   "sfx": [
+    {
+     "src_t": 48.6,
+     "name": "bruh",
+     "gain": 0.3
+    }
+   ],
+   "bleep": [],
+   "max_len": 59,
+   "min_len": 6,
+   "max_untouched": 12.0,
+   "jump_cuts": false,
+   "teaser": [
+    44.0,
+    46.8
+   ]
+  }
+ ]
+}

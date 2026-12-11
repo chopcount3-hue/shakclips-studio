@@ -1,0 +1,63 @@
+
+  153 videos across 11 channels, outliers at 2.0x or better
+
+    727.59x    192,084  vs       264 median   Hoàng Dũng Tv          Best Of FUNNIEST Moments From Tota, Ray &amp; Nina i
+            Unclassified
+    248.68x     65,652  vs       264 median   Hoàng Dũng Tv          Tota, Ray &amp; Nina Take Over Chinatown NYC
+            Unclassified
+    91.90x     10,569  vs       115 median   SpeedClipsTV           IShowSpeed Plays SHREK HORROR HOTEL 2☠️
+            Unclassified
+    30.93x    734,460  vs    23,747 median   NeverMissClip          clips that made Micah Richards famous
+            Unclassified
+    25.11x  2,903,082  vs   115,621 median   SpeedUniverse          iShowSpeed reacts to Fan Art.. ft. Jamal
+            Unclassified
+    23.51x    558,325  vs    23,747 median   NeverMissClip          Zlatan Ibrahimović Best Moments Compilation 2026😂
+            Unclassified
+    23.14x  11,264,600  vs   486,779 median   Druski                 Coulda Been Records ALABAMA Auditions hosted by Drus
+            Unclassified
+    20.72x      5,471  vs       264 median   Hoàng Dũng Tv          Tota &amp; Ray Trolling Each Other NONSTOP For 33 Mi
+            Unclassified
+    19.79x  2,288,155  vs   115,621 median   SpeedUniverse          iShowSpeed's First Time Playing GTA 6!
+            Unclassified
+    16.94x  12,548,350  vs   740,939 median   Kai Cenat Live         Watching Every Marvel Movie On Stream: Shang-Chi and
+            Unclassified
+    15.24x    361,930  vs    23,747 median   NeverMissClip          Diamond Gym Best Moments Compilation 2026
+            Unclassified
+    14.09x      3,719  vs       264 median   Hoàng Dũng Tv          Ray, Tota &amp; Nina Try Working At An Ice Cream Sho
+            Unclassified
+    13.18x  9,762,274  vs   740,939 median   Kai Cenat Live         Watching Every Marvel Movie On Stream: The Avengers 
+            Unclassified
+    10.25x  2,419,027  vs   235,970 median   SIGMA SPEEDY           Everytime Speed Becomes a Meme
+            Unclassified
+     9.83x      1,130  vs       115 median   SpeedClipsTV           7 Guinness World Records😱
+            The List
+     9.50x    482,795  vs    50,798 median   Concludely             Jaidyn Alexis CRASHED out on Blueface after he Pulle
+            Unclassified
+     7.36x    174,808  vs    23,747 median   NeverMissClip          Theo Von Funniest Moments Compilation 2026
+            Unclassified
+     7.15x  3,480,510  vs   486,779 median   Druski                 What are we even offering these people? #shorts
+            The Question
+     6.67x  1,574,094  vs   235,970 median   SIGMA SPEEDY           Everytime Speed and Kai Arguing
+            Unclassified
+     6.08x  2,961,745  vs   486,779 median   Druski                 How many people was in your class? #shorts
+            The Question
+     5.95x  1,403,755  vs   235,970 median   SIGMA SPEEDY           Everytime Speed Went Error
+            Unclassified
+     5.63x  2,742,286  vs   486,779 median   Druski                 LIL PAYDAY 45 #shorts
+            Unclassified
+     5.46x  1,287,309  vs   235,970 median   SIGMA SPEEDY           Everytime Speed Computer Attacked Him
+            Unclassified
+     5.22x      1,379  vs       264 median   Hoàng Dũng Tv          Kai Cenat, Davis vs Extra Emily FUNNIEST Moments at 
+            The Comparison
+     4.91x    567,939  vs   115,621 median   SpeedUniverse          iShowSpeed Returns to GTA RP.. *FUNNY*
+            Unclassified
+
+  skipped 1 channel(s) with under 4 videos collected - a median off one or
+  two videos is not a median: treyy live (3)
+
+  formulas among the outliers
+    39x  Unclassified
+     2x  The Question
+     1x  The List
+     1x  The Comparison
+
