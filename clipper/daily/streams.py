@@ -41,8 +41,30 @@ def creators():
 def done():
     p = os.path.join(HERE, 'streams_done.json'); return json.load(open(p)) if os.path.exists(p) else {}
 
+TRENDF = os.path.join(HERE, 'trending.txt')
+def trend_re():
+    """trending.txt: one keyword/regex per line for today's trending event (the run writes it from `streams.py trending`)"""
+    w = [l.strip() for l in open(TRENDF) if l.strip() and not l.startswith('#')] if os.path.exists(TRENDF) else []
+    return re.compile('|'.join(w), re.I) if w else None
+
+def trending():
+    """owner, 12 Dec: 'upload latest and trending videos ... your videos don't go viral'. Who is live, the most-viewed
+    Twitch clips of the last 24 h and 7 d, and the newest streams of every tracked creator: what people talk about NOW."""
+    cl = "edges{node{title viewCount createdAt videoOffsetSeconds video{id}}}"
+    q = [{"query": "query($l:String!){user(login:$l){login stream{title viewersCount createdAt} videos(first:2,type:ARCHIVE,sort:TIME){edges{node{id title createdAt lengthSeconds viewCount}}} d:clips(first:4,criteria:{period:LAST_DAY,sort:VIEWS_DESC}){%s} w:clips(first:4,criteria:{period:LAST_WEEK,sort:VIEWS_DESC}){%s}}}" % (cl, cl), "variables": {"l": l}} for l in creators()]
+    for r in gql(q):
+        u = (r.get('data') or {}).get('user')
+        if not u: continue
+        live = u['stream']
+        print(f"\n== {u['login']}  LIVE NOW: {live['viewersCount']} viewers | {live['title'][:80]}" if live else f"\n== {u['login']}  (offline)")
+        for e in u['videos']['edges']:
+            n = e['node']; print(f"   stream {n['id']} {n['createdAt'][:16]} {n['lengthSeconds'] / 3600:4.1f}h {n['viewCount']:>9} views | {n['title'][:70]}")
+        for k, lab in (('d', '24h'), ('w', '7d ')):
+            for e in u[k]['edges']:
+                c = e['node']; print(f"   top clip {lab} {c['viewCount']:>7} views  vod {(c['video'] or {}).get('id')}@{c['videoOffsetSeconds']} | {c['title'][:60]}")
+
 def pick(days):
-    cut = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).isoformat()[:19]; dn = done(); names = creators(); rows = []
+    cut = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).isoformat()[:19]; dn = done(); names = creators(); rows = []; tr = trend_re()
     q = [{"query": "query($l:String!){user(login:$l){login displayName videos(first:10,type:ARCHIVE,sort:TIME){edges{node{id title lengthSeconds createdAt viewCount game{name}}}}}}", "variables": {"l": l}} for l in names]
     for r in gql(q):
         u = (r.get('data') or {}).get('user')
@@ -54,7 +76,8 @@ def pick(days):
             age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(n['createdAt'].replace('Z', '+00:00'))).total_seconds() / 86400
             sc = math.log10(n['viewCount'] + 10) + 0.8 * bool(MARATHON.search(n['title'])) + 0.8 * bool(COLLAB.search(n['title'])) \
                  + 0.8 * len(others) + 0.7 * (u['login'] in BIG) + 0.2 * min(n['lengthSeconds'] / 3600, 12) / 12 \
-                 + 0.9 * max(0.0, 1 - age / days) - 0.5 * bool(GTA.search(n['title'])) - 0.12 * len(dn.get(n['id'], [])) - 5 * (len(dn.get(n['id'], [])) >= 12)
+                 + 0.9 * max(0.0, 1 - age / days) - 0.5 * bool(GTA.search(n['title'])) - 0.12 * len(dn.get(n['id'], [])) - 5 * (len(dn.get(n['id'], [])) >= 12) \
+                 + 1.2 * (age < 1.5) + 1.2 * bool(tr and tr.search(n['title'])) + 1.0 * ('ishowspeed' in [u['login']] + others)   # 12 Dec: fresh, trending, Speed
             rows.append((sc, u['login'], u['displayName'], n))
     rows.sort(key=lambda x: -x[0])
     for sc, login, name, n in rows:
@@ -136,8 +159,9 @@ def moments(vod, top, win_pre, win_post):
     open(os.path.join(d, 'moments.md'), 'w').write('\n'.join(lines) + '\n'); print('\n'.join(lines))
 
 if __name__ == '__main__':
-    ap = argparse.ArgumentParser(); ap.add_argument('cmd'); ap.add_argument('vod', nargs='?'); ap.add_argument('--days', type=float, default=4)
+    ap = argparse.ArgumentParser(); ap.add_argument('cmd'); ap.add_argument('vod', nargs='?'); ap.add_argument('--days', type=float, default=4)   # cmd: pick | moments | trending
     ap.add_argument('--top', type=int, default=16); ap.add_argument('--pre', type=int, default=55); ap.add_argument('--post', type=int, default=35)
     a = ap.parse_args()
     if a.cmd == 'pick': pick(a.days)
     elif a.cmd == 'moments': moments(a.vod, a.top, a.pre, a.post)
+    elif a.cmd == 'trending': trending()

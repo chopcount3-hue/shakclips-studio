@@ -4,6 +4,19 @@
 no long video**. Steps 6 and 6b (long video, thumbnail) are PAUSED: skip them, make no thumbnail, and pick no long-video
 moments. Use the 3rd upload for a 3rd Short. Spread the 3 Shorts over different moments (two streamers if the streams allow).
 
+**12 Dec: TRENDING FIRST (owner: "upload latest and trending videos of ishowspeed and kai cenat, your videos don't go viral").**
+Before picking anything run `python3 $D/streams.py trending` (who is LIVE now, top Twitch clips of the last 24 h and 7 d,
+newest streams) and copy its top lines into the daily log. Then choose the day's 3 Shorts like this:
+1. **The trending event** of the last 36 h (a live title or this week's top clips: e.g. 12 Dec "KAI X AVENGERS STREAM",
+   Kai's Marvel marathon with the Avengers on his birthday). Clip it from the newest stream, even one still in progress,
+   and put the event's words in the title with the names ("Kai Cenat Met the Avengers..."). Write the event's keywords
+   into `$D/trending.txt` (one per line) before `streams.py pick`, which boosts matching streams.
+2. **At least 1 IShowSpeed Short every day**: Speed Shorts are our best (6 of the top 8, 8-25k views; Kai and Agent00
+   Shorts sit near 1k). Speed streams on YouTube now (not downloadable here), so use his newest Twitch stream's unused
+   moments (his top clips of the week first, e.g. "speed is traumatized" 24k views), or Speed in a fresh Twitch collab.
+3. No Agent00 / Fanum / Chris / Ray-only Short unless that clip is in the trending board (top 24 h clips).
+`streams.py pick` now adds +1.2 for a stream under 36 h old, +1.2 for a trending.txt match and +1.0 for Speed.
+
 **25 Nov change (owner: "don't only post GTA6 videos ... clip the videos from Kai Cenat and IShowSpeed marathon type,
 mafia[thon] type, AMP type streams. See the chat hypes and best moments ... make long form and short form videos", "fuck
 gta 6", "don't edit videos in that frame ... fit it ... keep the background as motion blur type").** The channel is now

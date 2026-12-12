@@ -17,6 +17,10 @@ supporting. Everything not proven yet is an experiment.
 7. Kai Cenat / IShowSpeed / AMP stream moments (owner, 25 Nov), found from chat laugh/hype spikes + community clips
    (streams.py). Skip a moment that 3+ channels (or one 100k+ copy) already posted.
 8. Ad-safe only: no sexual content or nudity, real violence or slurs; bleep strong swears (lib.bleeps does it from the transcript).
+12. Owner, 12 Dec: "upload latest and trending videos of ishowspeed and kai cenat, your videos don't go viral". Data to 12 Dec:
+    Speed Shorts = 6 of the top 8 (8-25k views, even from weeks-old streams); Kai/Agent00 Shorts ~1k (huge competition:
+    a Kai clip only wins if it is the trending event and posted fast). Daily: 1 trending-event Short + >= 1 Speed Short
+    (RUNBOOK 'TRENDING FIRST', streams.py trending, trending.txt).
 11. Owner, 3 Dec: "your shorts are not good don't make this much camera movements and sfx is very much" -> calm style:
     still `hold` framing per cut, <= 2 slow pushes (<= 1.8x), no shake/punch/flash, <= 3 sfx, silent notes, <= 4 notes,
     <= 2 stickers (lib.calm() enforces it). The 1 Dec Speed Short had 6 zooms at 2.6-3x, a punch, a shake and 13 sfx in 19 s.
