@@ -1,4 +1,5 @@
 # today's trending event (one keyword or regex per line); the run rewrites this from `streams.py trending` every day
 AVENGERS
 MARVEL
-SPIDER
+DOWNEY
+FEIGE
