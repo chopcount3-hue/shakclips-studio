@@ -48,7 +48,7 @@ const SPR = {}, BIG = {};
 function roundFlag(img, n) { const c = canvas(n), x = c.getContext('2d'); x.beginPath(); x.arc(n / 2, n / 2, n / 2 - 1, 0, 7); x.clip(); x.drawImage(img, 0, 0, n, n); return c; }
 const loads = CODES.map(c => new Promise(res => {
   const i = new Image(); i.onload = () => { SPR[c] = roundFlag(i, 4 * R); SPR[c].img = i; res(); }; i.onerror = res;
-  i.src = URL.createObjectURL(new Blob([SVG[c][1]], { type: 'image/svg+xml' }));
+  i.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(SVG[c][1]);   // data: URL, not blob: (blob: images are blocked on claude.ai artifacts)
 }));
 const GLOSS = (() => {
   const n = 4 * R, h = n / 2, c = canvas(n), x = c.getContext('2d');
