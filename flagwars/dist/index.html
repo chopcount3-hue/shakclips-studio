@@ -22,8 +22,8 @@ button[aria-pressed=true]{background:var(--gold);color:#1b1500;border-color:var(
 button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 #stage{width:min(calc(100vw - 16px),calc((100vh - 140px)*0.5625));margin:0 auto 16px}
 #stage canvas{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:14px;background:#0b1026}
-body.stream .top{display:none}body.stream #stage{width:min(100vw,100vh*0.5625);margin:0 auto}body.stream canvas{border-radius:0}
-</style></head><body>
+body.stream .top{display:none}#yts{position:fixed;left:8px;bottom:8px;font:700 15px Rubik,sans-serif;color:#fff;background:#c0263acc;padding:4px 9px;border-radius:6px;display:none;z-index:9}body.stream #stage{width:min(100vw,100vh*0.5625);margin:0 auto}body.stream canvas{border-radius:0}
+</style></head><body><div id="yts"></div>
 <div class="top"><h1>Flag Wars</h1><p class="note">Live preview: 64 countries, fully random, survive the drop = +1 point. Chat is simulated here (DEMO CHAT).</p>
 <div class="ctl"><button data-speed="1" aria-pressed="true">Normal</button><button data-speed="4" aria-pressed="false">4× speed</button><button data-speed="12" aria-pressed="false">12× speed</button><button id="vo" aria-pressed="false">Turn on commentary</button><button id="fin">Show the winner</button><button id="rst">Restart</button></div></div>
 <div id="stage"><canvas id="cv" width="1080" height="1920" aria-label="Flag Wars: country flags drop through an obstacle course into plus-one or out gates, with a live points leaderboard"></canvas></div>
@@ -41,7 +41,7 @@ const CODES = Object.keys(SVG), NAME = c => SVG[c][0];
 const W = 1080, H = 1920, AX = 40, AY = 420, AW = 1000, AH = 1010, R = 24, SW = AW / 6;
 const ROUND_MAX = 40, BREAK = 4, HOURS = 10;
 const GOLD = '#ffd23f', CYAN = '#3ee0ff', GREEN = '#2ee07a', RED = '#ff3b5c', MUT = '#9aa6d6', TEAL = '#4be3b0', PINK = '#ff6fa5', VIOLET = '#b49bff';
-const SHIELD_AT = 20, REVIVE_AT = 40, POWERS = 30, SIM_CHAT = location.hash !== '#stream';   // demo chat only in the preview, never on the real stream
+const SHIELD_AT = 20, REVIVE_AT = 40, POWERS = 30, SIM_CHAT = !location.hash.startsWith('#stream');   // demo chat only in the preview, never on the real stream
 const cv = document.getElementById('cv'), g = cv.getContext('2d');
 const { Engine, Bodies, Body, Composite, Events } = Matter;
 const rnd = (a, b) => a + Math.random() * (b - a);
@@ -204,7 +204,47 @@ async function pollChat() {
     if (chatId < 0) { chatId = ms.length ? ms[ms.length - 1].id : 0; return; }
     for (const m of ms) if (m.id > chatId) { chatId = m.id; onChat(m.user, m.text); } } catch (e) {}
 }
-if (!SIM_CHAT) setInterval(pollChat, 1500);
+// ---------- real YouTube live chat, read straight from the official YouTube Data API v3 (no scraping) ----------
+// OBS / laptop: FlagWars.html#stream&key=API_KEY&channel=UC...   (or &video=VIDEO_ID; &poll=seconds, default 20)
+// Quota: liveChatMessages.list ~5 units/call -> a 20 s poll is ~9,000 units in 10 h (free daily quota 10,000).
+// No key -> the server mode above (chat.json written by a local reader) is used instead.
+const HP = new URLSearchParams(location.hash.replace(/^#stream&?/, ''));
+const YT = { key: HP.get('key'), video: HP.get('video'), channel: HP.get('channel') || 'UCgOUG3BF0gV_RBMX8pb3ceQ',
+  poll: Math.max(5, +HP.get('poll') || 20), chatId: null, page: null, seen: new Set(), n: 0, status: 'off' };
+const ytShow = t => { YT.status = t; const e = document.getElementById('yts'); if (e) { e.textContent = t; e.style.display = /^(ok|off)$/.test(t) ? 'none' : 'block'; } };
+const ytGet = async (path, q) => { const r = await fetch('https://www.googleapis.com/youtube/v3/' + path + '?' + new URLSearchParams({ ...q, key: YT.key }));
+  const d = await r.json().catch(() => ({})); if (!r.ok) throw Object.assign(new Error((d.error && d.error.message) || r.status), { reason: d.error && d.error.errors && d.error.errors[0] && d.error.errors[0].reason, code: r.status }); return d; };
+async function ytFind(tries = 0) {
+  try {
+    let vid = YT.video;
+    if (!vid) { ytShow('Chat: looking for the live stream…');
+      const d = await ytGet('search', { part: 'id', channelId: YT.channel, eventType: 'live', type: 'video', maxResults: 1 });   // 100 units: retried at most 20x
+      vid = d.items && d.items[0] && d.items[0].id.videoId; }
+    if (vid) { const d = await ytGet('videos', { part: 'liveStreamingDetails', id: vid });
+      YT.chatId = d.items && d.items[0] && d.items[0].liveStreamingDetails && d.items[0].liveStreamingDetails.activeLiveChatId; }
+    if (YT.chatId) { ytShow('ok'); return ytPoll(); }
+    ytShow('Chat: stream not live yet, retrying…');
+  } catch (e) { ytShow('Chat error: ' + (e.reason || e.message)); if (e.code === 400 || e.code === 403 && e.reason !== 'rateLimitExceeded') return; }
+  if (tries < 20) setTimeout(() => ytFind(tries + 1), 120000);
+}
+async function ytPoll() {
+  let wait = YT.poll * 1000;
+  try {
+    const d = await ytGet('liveChat/messages', { liveChatId: YT.chatId, part: 'snippet,authorDetails', maxResults: 2000, ...(YT.page ? { pageToken: YT.page } : {}) });
+    YT.page = d.nextPageToken; wait = Math.max(wait, d.pollingIntervalMillis || 0);
+    for (const m of d.items || []) { if (YT.seen.has(m.id)) continue; YT.seen.add(m.id);
+      const t = m.snippet && (m.snippet.displayMessage || (m.snippet.textMessageDetails && m.snippet.textMessageDetails.messageText));
+      if (t) { YT.n++; onChat((m.authorDetails && m.authorDetails.displayName) || 'chat', t); } }
+    if (YT.seen.size > 20000) YT.seen = new Set([...YT.seen].slice(-5000));
+    ytShow('ok');
+  } catch (e) {
+    if (e.reason === 'liveChatEnded' || e.code === 404) { YT.chatId = YT.page = null; ytShow('Chat: live chat ended, looking again…'); return setTimeout(ytFind, 120000); }
+    if (e.reason === 'quotaExceeded' || e.reason === 'dailyLimitExceeded') { ytShow('Chat paused: YouTube API daily quota used up'); wait = 3600000; }
+    else { ytShow('Chat error: ' + (e.reason || e.message)); wait = Math.max(wait, 30000); }
+  }
+  setTimeout(ytPoll, wait);
+}
+if (!SIM_CHAT) { if (YT.key) ytFind(); else setInterval(pollChat, 1500); }
 const FANS = ['in','in','in','pk','pk','bd','br','br','us','id','ph','eg','ng','mx','ma','tr','vn','ar','co','sa'];
 function demoChat() { if (!SIM_CHAT || S.t < S.chatNext) return; S.chatNext = S.t + rnd(.05, .3);
   if (S.hotRound !== S.round) { S.hotRound = S.round; S.hot = FANS[Math.floor(Math.random() * FANS.length)]; }   // each round one country's fans 'raid' the chat
@@ -440,12 +480,12 @@ vob.addEventListener('click', async () => {
   vob.textContent = 'Loading voice…';
   try { await voOn(); vob.textContent = 'Mute commentary'; vob.setAttribute('aria-pressed', 'true'); } catch (e) { vob.textContent = 'Sound blocked by browser'; }
 });
-if (location.hash === '#stream') voOn().catch(() => {});   // the stream machine runs Chrome with autoplay allowed
-const mode = () => document.body.classList.toggle('stream', location.hash === '#stream');
+if (location.hash.startsWith('#stream')) voOn().catch(() => {});   // the stream machine runs Chrome with autoplay allowed
+const mode = () => document.body.classList.toggle('stream', location.hash.startsWith('#stream'));
 addEventListener('hashchange', mode); mode();
 S = null; reset();
 const fonts = Promise.all([document.fonts.load('400 40px Bungee'), document.fonts.load('800 24px Rubik')]).catch(() => {});
 Promise.race([Promise.all([fonts, ...loads]), new Promise(r => setTimeout(r, 3000))]).then(() => { last = performance.now(); requestAnimationFrame(frame); });
-window.FW = { get S() { return S; }, step, finale, onChat, country, VO };
+window.FW = { get S() { return S; }, step, finale, onChat, country, VO, YT };
 }
 </script></body></html>

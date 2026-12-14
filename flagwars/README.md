@@ -30,6 +30,13 @@ stream key on the server (saved in /etc/flagwars.env, root-only; never sent anyw
 `dist/index.html` is the built page (voice clips inlined as base64); rebuild it with `python3 build.py` after changes.
 Tested 28 Nov: 1080x1920 at 30 fps with the voice in the audio used about 1.8 CPU cores.
 
-Live chat (the SAVE YOUR COUNTRY powers) is not connected yet: it should use the official YouTube Data API
+## Live chat from a laptop / OBS (added 14 Dec)
+OBS Browser Source, local file, 1080x1920, path ending `FlagWars.html#stream&key=YOUR_API_KEY` (YouTube Data API v3 key).
+The page finds the live stream on channel UCgOUG3BF0gV_RBMX8pb3ceQ itself (search.list, retried every 2 min, max 20x;
+`&video=ID` skips the search, `&channel=UC...` changes the channel) and polls liveChatMessages.list every 20 s (`&poll=s`),
+~9k of the free 10k daily units over 10 h. Errors show in a small red box bottom-left; it hides when chat is OK.
+Tested with mocked API responses (messages counted, quotaExceeded shown), not yet against the real API.
+
+Server mode (no key) still reads chat.json. Original note: it should use the official YouTube Data API
 (liveChatMessages), not scraping. The page already reads `chat.json` ({"msgs": [{id, user, text}]}) every 1.5 s in
 `#stream` mode.
