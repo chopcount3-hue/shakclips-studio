@@ -1,5 +1,6 @@
-# today's trending event (one keyword or regex per line); the run rewrites this from `streams.py trending` every day
+# today 14 Dec: Kai x Avengers cast still the week event; Doomsday premiere week; Speed vs Cole Palmer clip trending (7k/7d)
 AVENGERS
 MARVEL
-DOWNEY
-FEIGE
+DOOMSDAY
+EVANS
+PALMER
