@@ -1,0 +1,63 @@
+
+  153 videos across 11 channels, outliers at 2.0x or better
+
+    97.42x     11,301  vs       116 median   SpeedClipsTV           IShowSpeed Plays SHREK HORROR HOTEL 2☠️
+            Unclassified
+    30.74x    790,148  vs    25,706 median   NeverMissClip          clips that made Micah Richards famous
+            Unclassified
+    24.00x    103,678  vs     4,320 median   Carlos Sausage         Ishowspeed Funniest Moments You Missed! Compilation 
+            Unclassified
+    21.88x    562,431  vs    25,706 median   NeverMissClip          Zlatan Ibrahimović Best Moments Compilation 2026😂
+            Unclassified
+    14.76x    379,506  vs    25,706 median   NeverMissClip          Diamond Gym Best Moments Compilation 2026
+            Unclassified
+    13.06x  3,302,363  vs   252,913 median   SIGMA SPEEDY           Everytime Speed Becomes a Meme
+            Unclassified
+    12.12x  2,932,363  vs   241,921 median   SpeedUniverse          iShowSpeed reacts to Fan Art.. ft. Jamal
+            Unclassified
+     9.78x  2,365,280  vs   241,921 median   SpeedUniverse          iShowSpeed's First Time Playing GTA 6!
+            Unclassified
+     9.76x      1,132  vs       116 median   SpeedClipsTV           7 Guinness World Records😱
+            The List
+     9.37x     40,458  vs     4,320 median   Carlos Sausage         Ranking Ishowspeed Live Stream Moments 1  #ishowspee
+            Unclassified
+     8.86x  8,635,348  vs   974,195 median   Kai Cenat Live         MEETING THE AVENGERS ON STREAM
+            Unclassified
+     7.06x    181,537  vs    25,706 median   NeverMissClip          Theo Von Funniest Moments Compilation 2026
+            Unclassified
+     6.93x  6,754,593  vs   974,195 median   Kai Cenat Live         I FINALLY MET THE AVENGERS
+            Unclassified
+     6.45x  1,630,827  vs   252,913 median   SIGMA SPEEDY           Everytime Speed and Kai Arguing
+            Unclassified
+     5.67x  1,434,468  vs   252,913 median   SIGMA SPEEDY           Everytime Speed Went Error
+            Unclassified
+     5.37x  1,359,123  vs   252,913 median   SIGMA SPEEDY           Everytime Speed Computer Attacked Him
+            Unclassified
+     4.95x     30,336  vs     6,126 median   Dookie67               &quot;Speed it's La Peace&quot; 💀
+            Unclassified
+     4.61x        535  vs       116 median   SpeedClipsTV           IShowSpeed Got CHASED By SPIRIT OF DEATH 💀😂
+            Unclassified
+     4.59x     28,124  vs     6,126 median   Dookie67               JYNXZI ITS LA PEACE
+            Unclassified
+     4.44x     27,176  vs     6,126 median   Dookie67               IShowSpeed Got DIAMONDS!
+            Unclassified
+     4.40x  1,063,713  vs   241,921 median   SpeedUniverse          ISHOWSPEED Vs. CHINA'S CRAZIEST ROBOTS!
+            The Comparison
+     4.38x     26,826  vs     6,126 median   Dookie67               IShowSpeed Falls In Love In GTA 6 CHARACTER!
+            Unclassified
+     4.30x  1,484,176  vs   345,372 median   Live Speedy            I just launched my shoe brand..
+            Unclassified
+     4.06x  3,960,092  vs   974,195 median   Kai Cenat Live         Kai Cenat Gets Ignored By Pedro Pascal 😂
+            Unclassified
+     3.84x     55,006  vs    14,322 median   Concludely             Ashley is HAPPY that Blueface is spending the night 
+            Unclassified
+
+  skipped 1 channel(s) with under 4 videos collected - a median off one or
+  two videos is not a median: treyy live (3)
+
+  formulas among the outliers
+    42x  Unclassified
+     2x  The Comparison
+     1x  The List
+     1x  The Warning
+
