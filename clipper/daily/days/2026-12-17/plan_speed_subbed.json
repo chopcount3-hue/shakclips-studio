@@ -1,0 +1,148 @@
+{
+ "source": "/home/claude/gtaday/clips/spi_7110.mp4",
+ "transcript": "/home/claude/gtaday/tx/spi_7110.fixed.json",
+ "asr": "",
+ "min_word_prob": 0.5,
+ "min_narration": 0,
+ "cap_mode": "single",
+ "cap_size": 132,
+ "cap_colors": {
+  "OH": "yellow",
+  "MY": "yellow",
+  "GOSH": "yellow",
+  "GOD": "yellow",
+  "WOW": "yellow",
+  "BRO": "yellow",
+  "CHAT": "yellow",
+  "WAIT": "yellow",
+  "WHAT": "yellow",
+  "YO": "yellow",
+  "HOLY": "yellow",
+  "BRUH": "yellow",
+  "HUH": "yellow",
+  "GTA": "green",
+  "SIX": "green",
+  "6": "green",
+  "VI": "green",
+  "GOOD": "green",
+  "INSANE": "green",
+  "CRAZY": "green",
+  "PLAYING": "green",
+  "GAME": "green",
+  "FINALLY": "green",
+  "YES": "green",
+  "GRAPHICS": "green",
+  "BEAUTIFUL": "green",
+  "GO": "green",
+  "FIRE": "green",
+  "REAL": "green",
+  "WE": "green",
+  "W": "green",
+  "NO": "red",
+  "NAH": "red",
+  "CAN'T": "red",
+  "PLEASE": "red",
+  "STOP": "red",
+  "RUN": "red",
+  "COPS": "red",
+  "POLICE": "red",
+  "DEAD": "red",
+  "DIED": "red"
+ },
+ "hook_size": 80,
+ "note_size": 92,
+ "sfx_dirs": [
+  "/home/claude/gtaday/sfx_user_safe",
+  "/home/claude/studio/clipper/sfx/made",
+  "/home/claude/studio/clipper/sfx/drive",
+  "/home/claude/studio/clipper/sfx/cc0"
+ ],
+ "trans_sfx_gain": 0.25,
+ "layout": "blur",
+ "zoom": 1.2,
+ "title_png": "/home/claude/gtaday/titles/title_1bc335fbcb.png",
+ "music": {
+  "file": "/home/claude/studio/clipper/bgm/funny/quirky_dog.mp3",
+  "gain": 0.06,
+  "from": 0
+ },
+ "clips": [
+  {
+   "title": "Speed Asked Every Table 1 Question for a Free iPhone 😭 #ishowspeed #shorts",
+   "hook": "",
+   "ranges": [
+    [
+     38.6,
+     44.3
+    ],
+    [
+     46.6,
+     50.0
+    ],
+    [
+     53.7,
+     58.8
+    ],
+    [
+     62.5,
+     64.0
+    ],
+    [
+     71.7,
+     74.2
+    ],
+    [
+     82.7,
+     87.2
+    ]
+   ],
+   "notes": [
+    {
+     "src_t": 40.4,
+     "text": "FREE iPHONE DUO 📱",
+     "color": "yellow",
+     "dur": 1.5,
+     "y": 0.37,
+     "rot": -3
+    },
+    {
+     "src_t": 54.4,
+     "text": "JUST SUBBED 👀",
+     "color": "red",
+     "dur": 1.4,
+     "y": 0.37,
+     "rot": -3
+    }
+   ],
+   "stickers": [
+    {
+     "src_t": 86.5,
+     "emoji": "😭",
+     "pos": [
+      0.74,
+      0.33
+     ],
+     "size": 210,
+     "dur": 1.4
+    }
+   ],
+   "fx": [],
+   "sfx": [
+    {
+     "src_t": 86.4,
+     "name": "funny_laugh_2",
+     "gain": 0.3
+    }
+   ],
+   "bleep": [],
+   "max_len": 59,
+   "min_len": 6,
+   "max_untouched": 12.0,
+   "jump_cuts": false,
+   "teaser": [
+    84.8,
+    87.0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+
+  153 videos across 11 channels, outliers at 2.0x or better
+
+    98.19x     11,390  vs       116 median   SpeedClipsTV           IShowSpeed Plays SHREK HORROR HOTEL 2☠️
+            Unclassified
+    30.88x    795,848  vs    25,770 median   NeverMissClip          clips that made Micah Richards famous
+            Unclassified
+    24.51x    105,978  vs     4,324 median   Carlos Sausage         Ishowspeed Funniest Moments You Missed! Compilation 
+            Unclassified
+    21.86x    563,231  vs    25,770 median   NeverMissClip          Zlatan Ibrahimović Best Moments Compilation 2026😂
+            Unclassified
+    14.89x    383,681  vs    25,770 median   NeverMissClip          Diamond Gym Best Moments Compilation 2026
+            Unclassified
+    13.46x  3,436,940  vs   255,413 median   SIGMA SPEEDY           Everytime Speed Becomes a Meme
+            Unclassified
+    12.16x  2,944,786  vs   242,113 median   SpeedUniverse          iShowSpeed reacts to Fan Art.. ft. Jamal
+            Unclassified
+     9.82x  2,377,676  vs   242,113 median   SpeedUniverse          iShowSpeed's First Time Playing GTA 6!
+            Unclassified
+     9.76x      1,132  vs       116 median   SpeedClipsTV           7 Guinness World Records😱
+            The List
+     9.42x  8,697,995  vs   923,396 median   Kai Cenat Live         MEETING THE AVENGERS ON STREAM
+            Unclassified
+     9.36x     40,462  vs     4,324 median   Carlos Sausage         Ranking Ishowspeed Live Stream Moments 1  #ishowspee
+            Unclassified
+     7.84x  1,485,783  vs   189,520 median   Live Speedy            I just launched my shoe brand..
+            Unclassified
+     7.45x  6,882,182  vs   923,396 median   Kai Cenat Live         I FINALLY MET THE AVENGERS
+            Unclassified
+     7.13x    183,626  vs    25,770 median   NeverMissClip          Theo Von Funniest Moments Compilation 2026
+            Unclassified
+     6.42x  1,639,195  vs   255,413 median   SIGMA SPEEDY           Everytime Speed and Kai Arguing
+            Unclassified
+     6.23x  1,180,508  vs   189,520 median   Live Speedy            iShowSpeed Returns To SHANGHAI!
+            Unclassified
+     6.19x  1,173,540  vs   189,520 median   Live Speedy            I Raced The World's Fastest Robot..
+            Unclassified
+     5.83x     67,563  vs    11,596 median   Concludely             The Cute moment Neveah Feeds John JR a Lemon for the
+            Unclassified
+     5.63x  1,438,997  vs   255,413 median   SIGMA SPEEDY           Everytime Speed Went Error
+            Unclassified
+     5.36x  1,368,885  vs   255,413 median   SIGMA SPEEDY           Everytime Speed Computer Attacked Him
+            Unclassified
+     5.34x  1,293,885  vs   242,113 median   SpeedUniverse          ISHOWSPEED Vs. CHINA'S CRAZIEST ROBOTS!
+            The Comparison
+     4.61x        535  vs       116 median   SpeedClipsTV           IShowSpeed Got CHASED By SPIRIT OF DEATH 💀😂
+            Unclassified
+     4.44x  4,097,334  vs   923,396 median   Kai Cenat Live         Kai Cenat Gets Ignored By Pedro Pascal 😂
+            Unclassified
+     4.09x     47,437  vs    11,596 median   Concludely             Neveah WARNS Blueface’s GF Ashley to Stop Playing wi
+            The Warning
+     3.77x     97,059  vs    25,770 median   NeverMissClip          Druski &amp; Bambi Funniest Moments Compilation 2026
+            Unclassified
+
+  skipped 1 channel(s) with under 4 videos collected - a median off one or
+  two videos is not a median: treyy live (3)
+
+  formulas among the outliers
+    39x  Unclassified
+     2x  The Comparison
+     1x  The List
+     1x  The Warning
+
