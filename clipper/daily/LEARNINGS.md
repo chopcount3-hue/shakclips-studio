@@ -5,6 +5,9 @@ Keep "Current rules" short (at most 15 bullets). A rule gets here only after 3+ 
 supporting. Everything not proven yet is an experiment.
 
 ## Current rules (apply every day)
+0. (18 Dec, owner: "views are low") Freshness + variety: >= 2 of 3 Shorts from streams < 48 h old; max 3 Shorts per
+   stream; no "1 <thing>" titles (22/22 used it 10-18 Dec, all flat at 1-3.7k); rotate the emoji; frame 1 = peak
+   reaction. variety_check.py enforces the template, emoji and 3-per-stream rules.
 1. English streamers first (US audience pays the highest RPM). Non-English only if the moment needs no words.
 2. Payoff first: open every Short with a 2.5-3 s teaser of the best moment (the rage line, the fail, the reaction), then rewind.
 3. Cut to the dialogue: keep the lines that tell the story; land at 15-20 s (length test closed 27 Nov: 17 s 978 vs 22 s 229) (24 Nov: Speed 18 s 3,044 views and 88.8% viewed;

@@ -1,5 +1,21 @@
 # Shak Replay daily run – STREAM MOMENTS of Kai Cenat, IShowSpeed & AMP (3 Shorts a day, US audience)
 
+**18 Dec FIX (owner, angry: "make good videos, views are low"). Read this first; it overrides older title rules.**
+Data 10-18 Dec: 22 of 22 titles used one template ("<Name> <verb> 1 <thing> 😭") and no Short passed 3.7k in 5 days.
+The Avengers stream gave 9 Shorts: the first 3 (posted within 2 days) got 21k / 11.8k / 6k, the 6 after that 1.2-3.7k.
+1. **Fresh beats everything.** Each day at least 2 of the 3 Shorts come from a stream that ended (or is live) in the
+   last 48 h. `streams.py trending` first; a moment that is already a top Twitch clip of the last 24 h goes in the
+   11:00 ET slot. Old-VOD moments only fill a slot when nothing fresh qualifies (say so in the report).
+2. **Max 3 Shorts per stream**, all within 3 days of that stream. Then move on, even if moments are left.
+3. **New title style.** Never the "1 <thing>" template. Names first, then the concrete thing that happens, in plain
+   words a viewer can picture: "Speed Gave a Stranger His Car Keys", "Kai Cenat Got Kicked Out of His Own Stream",
+   "'Who Is Me?' Spider-Gwen Broke Speed". Rotate the emoji (💀 😳 🤯 😂 🔥 😬 👀), never the same twice in a row.
+   Write 5 titles in different shapes (statement, quote, question, number of $ or hours) and pick with title.py.
+4. **First second.** Frame 1 is the loudest/most extreme reaction of the clip (face big, mid-reaction), not a set-up
+   shot; the title box is readable in under 1 s (max 7 words). Cut every pause longer than 0.4 s. Target 12-20 s.
+5. Before drafting each Short run `python3 $D/variety_check.py --title "<title>" --vod <vod id>`: it must print PASS.
+6. Ray / Agent00 / Fanum-only Shorts only when the clip is on the trending board (rule 3 below still stands).
+
 **3 Dec change (owner: "Don't make long form videos from tomorrow make 3 shorts only").** Every day is **3 Shorts and
 no long video**. Steps 6 and 6b (long video, thumbnail) are PAUSED: skip them, make no thumbnail, and pick no long-video
 moments. Use the 3rd upload for a 3rd Short. Spread the 3 Shorts over different moments (two streamers if the streams allow).
