@@ -1,0 +1,63 @@
+
+  152 videos across 11 channels, outliers at 2.0x or better
+
+    99.32x     11,521  vs       116 median   SpeedClipsTV           IShowSpeed Plays SHREK HORROR HOTEL 2☠️
+            Unclassified
+    40.15x  2,632,100  vs    65,557 median   Speedy Boykins         iShowSpeed &amp; Jamal Do The FAMOUS CHINESE DANCE I
+            Unclassified
+    30.66x    802,143  vs    26,163 median   NeverMissClip          clips that made Micah Richards famous
+            Unclassified
+    25.09x    108,573  vs     4,328 median   Carlos Sausage         Ishowspeed Funniest Moments You Missed! Compilation 
+            Unclassified
+    21.56x    564,102  vs    26,163 median   NeverMissClip          Zlatan Ibrahimović Best Moments Compilation 2026😂
+            Unclassified
+    14.88x    389,246  vs    26,163 median   NeverMissClip          Diamond Gym Best Moments Compilation 2026
+            Unclassified
+    13.69x  3,540,286  vs   258,684 median   SIGMA SPEEDY           Everytime Speed Becomes a Meme
+            Unclassified
+    12.19x  2,957,760  vs   242,573 median   SpeedUniverse          iShowSpeed reacts to Fan Art.. ft. Jamal
+            Unclassified
+     9.87x  2,393,713  vs   242,573 median   SpeedUniverse          iShowSpeed's First Time Playing GTA 6!
+            Unclassified
+     9.76x      1,132  vs       116 median   SpeedClipsTV           7 Guinness World Records😱
+            The List
+     9.35x     40,464  vs     4,328 median   Carlos Sausage         Ranking Ishowspeed Live Stream Moments 1  #ishowspee
+            Unclassified
+     8.55x  2,737,875  vs   320,214 median   Kai Cenat Live         BIRTHDAY STREAM🎂
+            Unclassified
+     7.21x    472,442  vs    65,557 median   Speedy Boykins         iShowSpeed REUNITES With Chinese Donald Trump!
+            Unclassified
+     7.10x    185,682  vs    26,163 median   NeverMissClip          Theo Von Funniest Moments Compilation 2026
+            Unclassified
+     6.47x    424,242  vs    65,557 median   Speedy Boykins         iShowSpeed RIZZES UP Lucy From Cyberpunk 😭❤️ (GETS H
+            Unclassified
+     6.46x  1,186,695  vs   183,571 median   Live Speedy            iShowSpeed Returns To SHANGHAI!
+            Unclassified
+     6.45x  1,184,009  vs   183,571 median   Live Speedy            I Raced The World's Fastest Robot..
+            Unclassified
+     6.37x  1,646,744  vs   258,684 median   SIGMA SPEEDY           Everytime Speed and Kai Arguing
+            Unclassified
+     6.11x  1,481,813  vs   242,573 median   SpeedUniverse          ISHOWSPEED Vs. CHINA'S CRAZIEST ROBOTS!
+            The Comparison
+     5.59x  1,444,757  vs   258,684 median   SIGMA SPEEDY           Everytime Speed Went Error
+            Unclassified
+     5.33x  1,377,858  vs   258,684 median   SIGMA SPEEDY           Everytime Speed Computer Attacked Him
+            Unclassified
+     4.61x        535  vs       116 median   SpeedClipsTV           IShowSpeed Got CHASED By SPIRIT OF DEATH 💀😂
+            Unclassified
+     3.97x    260,389  vs    65,557 median   Speedy Boykins         iShowSpeed Meets Lucy From Cyberpunk In REAL LIFE!
+            Unclassified
+     3.81x     11,462  vs     3,005 median   Concludely             Chrisean says she Already has the Perfect Name if he
+            Unclassified
+     3.74x     97,881  vs    26,163 median   NeverMissClip          Druski &amp; Bambi Funniest Moments Compilation 2026
+            Unclassified
+
+  skipped 1 channel(s) with under 4 videos collected - a median off one or
+  two videos is not a median: treyy live (3)
+
+  formulas among the outliers
+    40x  Unclassified
+     2x  The Comparison
+     1x  The List
+     1x  The Question
+
