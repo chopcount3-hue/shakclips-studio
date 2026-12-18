@@ -11,6 +11,10 @@ Posting to Facebook costs no vidIQ credits. Every day = **5 clips**:
   and in streams_done.json. Never post them to YouTube (the vidIQ free plan allows 3 YouTube uploads a day).
 - If vidIQ refuses a Facebook destination, still publish the YouTube one, note the reason in the report, and keep going.
 - Make the 3 YouTube Shorts first; the 2 Facebook extras come last, so a slow day never costs a YouTube Short.
+- A run that fires while the day's 3 YouTube uploads are already used (e.g. a hand-fired evening run) still makes the
+  Shorts for the NEXT day's slots, publishes only each draft's FACEBOOK destination (vidiq_social_post_publish with
+  publicationIds), and leaves the YouTube destination as a 'NOT UPLOADED postId ... youtube publicationId ...' row.
+  The next run publishes exactly that YouTube publicationId in the row's own slot (its Facebook twin is already scheduled).
 
 **18 Dec FIX (owner, angry: "make good videos, views are low"). Read this first; it overrides older title rules.**
 Data 10-18 Dec: 22 of 22 titles used one template ("<Name> <verb> 1 <thing> 😭") and no Short passed 3.7k in 5 days.

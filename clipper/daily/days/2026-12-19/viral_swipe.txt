@@ -1,0 +1,63 @@
+
+  153 videos across 11 channels, outliers at 2.0x or better
+
+    99.84x     11,581  vs       116 median   SpeedClipsTV           IShowSpeed Plays SHREK HORROR HOTEL 2☠️
+            Unclassified
+    77.45x      9,062  vs       117 median   visrx                  one thing bout girls-rakai😂❤️‍🩹#rakai #2xrakai #fyp 
+            Unclassified
+    25.67x    805,207  vs    31,362 median   NeverMissClip          clips that made Micah Richards famous
+            Unclassified
+    25.39x    109,911  vs     4,329 median   Carlos Sausage         Ishowspeed Funniest Moments You Missed! Compilation 
+            Unclassified
+    18.00x    564,511  vs    31,362 median   NeverMissClip          Zlatan Ibrahimović Best Moments Compilation 2026😂
+            Unclassified
+    13.75x  3,574,005  vs   259,989 median   SIGMA SPEEDY           Everytime Speed Becomes a Meme
+            Unclassified
+    12.47x    391,017  vs    31,362 median   NeverMissClip          Diamond Gym Best Moments Compilation 2026
+            Unclassified
+    12.21x  2,963,391  vs   242,801 median   SpeedUniverse          iShowSpeed reacts to Fan Art.. ft. Jamal
+            Unclassified
+     9.89x  2,401,342  vs   242,801 median   SpeedUniverse          iShowSpeed's First Time Playing GTA 6!
+            Unclassified
+     9.76x      1,132  vs       116 median   SpeedClipsTV           7 Guinness World Records😱
+            The List
+     9.35x     40,469  vs     4,329 median   Carlos Sausage         Ranking Ishowspeed Live Stream Moments 1  #ishowspee
+            Unclassified
+     8.29x    590,739  vs    71,245 median   Live Speedy            iShowSpeed Returns To SHENZHEN!
+            Unclassified
+     8.09x        947  vs       117 median   visrx                  raka goes live in madi room wit vivet pants on😳❤️‍🩹#
+            Unclassified
+     7.41x  2,744,936  vs   370,498 median   Kai Cenat Live         BIRTHDAY STREAM🎂
+            Unclassified
+     6.35x  1,540,662  vs   242,801 median   SpeedUniverse          ISHOWSPEED Vs. CHINA'S CRAZIEST ROBOTS!
+            The Comparison
+     6.35x  1,649,958  vs   259,989 median   SIGMA SPEEDY           Everytime Speed and Kai Arguing
+            Unclassified
+     5.94x    186,263  vs    31,362 median   NeverMissClip          Theo Von Funniest Moments Compilation 2026
+            Unclassified
+     5.57x  1,447,384  vs   259,989 median   SIGMA SPEEDY           Everytime Speed Went Error
+            Unclassified
+     5.49x        642  vs       117 median   visrx                  #fyp #viral #trending #wooda #kamoxlena @Wooda @kamo
+            Unclassified
+     5.31x  1,380,908  vs   259,989 median   SIGMA SPEEDY           Everytime Speed Computer Attacked Him
+            Unclassified
+     5.27x    375,648  vs    71,245 median   Live Speedy            iShowSpeed's First Time in Gaodong Thousand Year Vil
+            Unclassified
+     5.03x    358,473  vs    71,245 median   Live Speedy            iShowSpeed's First Time In GUANGZHOU!
+            Unclassified
+     4.78x        559  vs       117 median   visrx                  He got humbled😭🥀 #madi2hottyy #reemknocks #plaqueboy
+            Unclassified
+     4.61x        535  vs       116 median   SpeedClipsTV           IShowSpeed Got CHASED By SPIRIT OF DEATH 💀😂
+            Unclassified
+     4.31x    306,947  vs    71,245 median   Live Speedy            iShowSpeed Returns To CHONGQING!
+            Unclassified
+
+  skipped 1 channel(s) with under 4 videos collected - a median off one or
+  two videos is not a median: treyy live (3)
+
+  formulas among the outliers
+    38x  Unclassified
+     2x  The Comparison
+     1x  The List
+     1x  The Question
+
