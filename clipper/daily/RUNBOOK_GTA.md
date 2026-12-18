@@ -1,5 +1,17 @@
 # Shak Replay daily run – STREAM MOMENTS of Kai Cenat, IShowSpeed & AMP (3 Shorts a day, US audience)
 
+**19 Dec: FACEBOOK PAGE "Shak replay" (owner: "connect my new Facebook page on which you upload same clips ... 3-5").**
+Facebook Page platformAccountId **1569646079557029** (platform FACEBOOK_PAGES, connected 19 Dec, canPublish true).
+Posting to Facebook costs no vidIQ credits. Every day = **5 clips**:
+- The 3 YouTube Shorts: ONE draft each with TWO destinations, YouTube (as before) + FACEBOOK_PAGES 1569646079557029,
+  both with the same publishAt (11:00 / 15:00 / 18:00 ET from slots.py). Facebook has no title field: its `text` is
+  the Short's title (without the hashtags) on line 1, a blank line, then the same description (credits included).
+- 2 extra clips for Facebook ONLY at `fb_extra` from slots.py (13:00 and 20:00 ET): made exactly like the Shorts (same
+  checks: variety_check.py PASS, originality, ad-safe, <= 59 s, credits), recorded in posts.csv with kind `fb_reel`
+  and in streams_done.json. Never post them to YouTube (the vidIQ free plan allows 3 YouTube uploads a day).
+- If vidIQ refuses a Facebook destination, still publish the YouTube one, note the reason in the report, and keep going.
+- Make the 3 YouTube Shorts first; the 2 Facebook extras come last, so a slow day never costs a YouTube Short.
+
 **18 Dec FIX (owner, angry: "make good videos, views are low"). Read this first; it overrides older title rules.**
 Data 10-18 Dec: 22 of 22 titles used one template ("<Name> <verb> 1 <thing> 😭") and no Short passed 3.7k in 5 days.
 The Avengers stream gave 9 Shorts: the first 3 (posted within 2 days) got 21k / 11.8k / 6k, the 6 after that 1.2-3.7k.
