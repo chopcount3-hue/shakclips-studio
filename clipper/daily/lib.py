@@ -131,6 +131,14 @@ def short(f, title, hook, ranges, notes, stickers, fxs, box=None, teaser=None, m
     if teaser: c['teaser'] = teaser
     p['clips'] = [c]; return p
 
+def plain(f, title, ranges, extra_bleep=(), rep=None, zoom=1.0, **k):
+    """Facebook clip (owner, 19 Dec: "for Facebook don't edit that much, only pick most funny and hyped clips and only add
+    captions and nothing else"): the 'fit' picture on its blurred copy + word captions + the safety bleeps. No title box,
+    no zooms, no notes, no stickers, no sfx, no music. ranges = the cut(s) of the moment, in clip seconds."""
+    p = short(f, title, '', ranges, [], [], [], context='', music=None, sfx=(), extra_bleep=extra_bleep, rep=rep, zoom=zoom, **k)
+    p['trans_sfx_gain'] = 0.0; p['clips'][0]['max_untouched'] = 999.0; p['clips'][0]['notes'] = []; p['clips'][0]['stickers'] = []; p['clips'][0]['fx'] = []; p['clips'][0]['sfx'] = []
+    return p
+
 def save(plans, outdir=WORK + '/plans'):
     os.makedirs(outdir, exist_ok=True)
     for k, p in plans.items(): json.dump(p, open(f'{outdir}/plan_{k}.json', 'w'), indent=1, ensure_ascii=False)

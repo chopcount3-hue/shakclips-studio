@@ -1,20 +1,23 @@
 # Shak Replay daily run – STREAM MOMENTS of Kai Cenat, IShowSpeed & AMP (3 Shorts a day, US audience)
 
-**19 Dec: FACEBOOK PAGE "Shak replay" (owner: "connect my new Facebook page on which you upload same clips ... 3-5").**
-Facebook Page platformAccountId **1569646079557029** (platform FACEBOOK_PAGES, connected 19 Dec, canPublish true).
-Posting to Facebook costs no vidIQ credits. Every day = **5 clips**:
-- The 3 YouTube Shorts: ONE draft each with TWO destinations, YouTube (as before) + FACEBOOK_PAGES 1569646079557029,
-  both with the same publishAt (11:00 / 15:00 / 18:00 ET from slots.py). Facebook has no title field: its `text` is
-  the Short's title (without the hashtags) on line 1, a blank line, then the same description (credits included).
-- 2 extra clips for Facebook ONLY at `fb_extra` from slots.py (13:00 and 20:00 ET): made exactly like the Shorts (same
-  checks: variety_check.py PASS, originality, ad-safe, <= 59 s, credits), recorded in posts.csv with kind `fb_reel`
-  and in streams_done.json. Never post them to YouTube (the vidIQ free plan allows 3 YouTube uploads a day).
-- If vidIQ refuses a Facebook destination, still publish the YouTube one, note the reason in the report, and keep going.
-- Make the 3 YouTube Shorts first; the 2 Facebook extras come last, so a slow day never costs a YouTube Short.
-- A run that fires while the day's 3 YouTube uploads are already used (e.g. a hand-fired evening run) still makes the
-  Shorts for the NEXT day's slots, publishes only each draft's FACEBOOK destination (vidiq_social_post_publish with
-  publicationIds), and leaves the YouTube destination as a 'NOT UPLOADED postId ... youtube publicationId ...' row.
-  The next run publishes exactly that YouTube publicationId in the row's own slot (its Facebook twin is already scheduled).
+**19 Dec (11:32 IST) FACEBOOK = 10 CAPTION-ONLY CLIPS A DAY (owner: "make more ... total 10 videos a day and for Facebook
+don't edit that much, only pick most funny and hyped clips and also only add captions and nothing else, upload 10 videos
+a day for Facebook"). Replaces the earlier 3+2 Facebook plan.**
+Facebook Page platformAccountId **1569646079557029** (FACEBOOK_PAGES, "Shak replay"). Facebook posts cost no vidIQ credits.
+- **YouTube stays 3 Shorts a day**, fully edited as before (calm 'fit' style, title box, etc.), YouTube destination ONLY.
+- **Facebook gets 10 clips a day, all made with `lib.plain(f, title, ranges)`**: the 'fit' picture on its blurred copy +
+  word captions + the safety bleeps, nothing else (no title box, no zooms, no notes, stickers, sfx or music). `zoom=`
+  1.0-1.3 (static) is allowed when the action is small in the frame. The 10 = the same 3 moments as today's YouTube
+  Shorts (rendered again with plain) + 7 more moments.
+- **Pick the funniest and most hyped moments**: chat laugh/hype spikes and top community clips from `streams.py moments`,
+  freshest streams first. 15-45 s each (max 59 s), cut to the moment; every clip ad-safe (bleeps), credits in the text.
+- Facebook text: line 1 = a title in the 18 Dec style (names first, the concrete thing, one emoji, no "1 <thing>"),
+  blank line, a 1-2 sentence description, the streamer credits + stream + "Edited by Shak Replay" line, 3-5 hashtags.
+- Times: `fb` from slots.py (10 ET slots, 08:00-21:30, 90 min apart), one Facebook-only draft per clip.
+- `variety_check.py --max-per-stream 5` for Facebook clips (3 for YouTube Shorts); the originality gate does not apply to
+  plain clips (the owner asked for caption-only), every other check does.
+- Record each in posts.csv with kind `fb_plain` and in streams_done.json. Make the 3 YouTube Shorts first, then the
+  Facebook clips, so a slow day never costs a YouTube Short. If time runs short, post as many Facebook clips as are ready.
 
 **18 Dec FIX (owner, angry: "make good videos, views are low"). Read this first; it overrides older title rules.**
 Data 10-18 Dec: 22 of 22 titles used one template ("<Name> <verb> 1 <thing> 😭") and no Short passed 3.7k in 5 days.

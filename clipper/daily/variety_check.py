@@ -14,6 +14,7 @@ D = os.path.dirname(os.path.abspath(__file__))
 ap = argparse.ArgumentParser()
 ap.add_argument('--title', required=True)
 ap.add_argument('--vod', required=True, help='Twitch VOD id the moment comes from')
+ap.add_argument('--max-per-stream', type=int, default=3, help='3 for YouTube Shorts; Facebook clips use 5')
 a = ap.parse_args()
 
 EMOJI = re.compile('[\U0001F300-\U0001FAFF\u2600-\u27BF]')
@@ -35,8 +36,8 @@ if rows:
 
 done = json.load(open(os.path.join(D, 'streams_done.json')))
 used = len(done.get(a.vod, []))
-if used >= 3:
-    problems.append(f'stream {a.vod} already gave {used} clips: max 3 Shorts per stream, move to a newer stream')
+if used >= a.max_per_stream:
+    problems.append(f'stream {a.vod} already gave {used} clips: max {a.max_per_stream} clips per stream, move to a newer stream')
 
 if problems:
     print('FAIL\n- ' + '\n- '.join(problems)); sys.exit(1)

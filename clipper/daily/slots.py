@@ -6,7 +6,7 @@ Owner, 3 Dec: "Don't make long form videos from tomorrow, make 3 shorts only" ->
 import datetime as dt, json, sys
 from zoneinfo import ZoneInfo
 ET, UTC = ZoneInfo('America/New_York'), dt.timezone.utc
-FB_EXTRA = ['13:00', '20:00']   # ET; 19 Dec owner: Facebook page gets 2 extra clips a day (5 total)
+FB = ['08:00', '09:30', '11:00', '12:30', '14:00', '15:30', '17:00', '18:30', '20:00', '21:30']   # ET; 19 Dec 11:32 IST owner: 10 caption-only clips a day on Facebook
 SHORTS = ['11:00', '15:00', '18:00']   # ET; US late morning, afternoon and evening (vidIQ free plan: 3 uploads/day = 3 Shorts)
 day = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else dt.datetime.now(ET).date()
 now = dt.datetime.now(UTC) + dt.timedelta(minutes=40)
@@ -15,4 +15,4 @@ def at(hm):
     while t < now: t += dt.timedelta(days=1)
     return t.strftime('%Y-%m-%dT%H:%M:%SZ')
 print(json.dumps({'shorts': [at(s) for s in SHORTS], 'et_labels': SHORTS,
-                  'fb_extra': [at(s) for s in FB_EXTRA], 'fb_extra_et': FB_EXTRA}, indent=1))
+                  'fb': [at(s) for s in FB], 'fb_et': FB}, indent=1))
