@@ -13,7 +13,10 @@ Facebook Page platformAccountId **1569646079557029** (FACEBOOK_PAGES, "Shak repl
   freshest streams first. 15-45 s each (max 59 s), cut to the moment; every clip ad-safe (bleeps), credits in the text.
 - Facebook text: line 1 = a title in the 18 Dec style (names first, the concrete thing, one emoji, no "1 <thing>"),
   blank line, a 1-2 sentence description, the streamer credits + stream + "Edited by Shak Replay" line, 3-5 hashtags.
-- Times: `fb` from slots.py (10 ET slots, 08:00-21:30, 90 min apart), one Facebook-only draft per clip.
+- Times (owner 19 Dec 11:49 IST: "upload on every timeline for india and usa 5 each"): `fb` from slots.py = 5 India
+  slots (17:00, 18:30, 19:30, 20:30, 22:30 IST) + 5 US slots (11:00, 13:00, 15:00, 18:00, 20:00 ET); `fb_labels` says
+  which is which. One Facebook-only draft per clip. Put the clips with the widest appeal (Speed IRL, big crowd moments)
+  in the India slots.
 - `variety_check.py --max-per-stream 5` for Facebook clips (3 for YouTube Shorts); the originality gate does not apply to
   plain clips (the owner asked for caption-only), every other check does.
 - Record each in posts.csv with kind `fb_plain` and in streams_done.json. Make the 3 YouTube Shorts first, then the
