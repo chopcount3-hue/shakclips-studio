@@ -1,0 +1,144 @@
+{
+ "source": "/home/claude/gtaday/clips/kaicenat_m13.mp4",
+ "transcript": "/home/claude/gtaday/tx/kaicenat_m13.fixed.json",
+ "asr": "",
+ "min_word_prob": 0.5,
+ "min_narration": 0,
+ "cap_mode": "single",
+ "cap_size": 132,
+ "cap_colors": {
+  "OH": "yellow",
+  "MY": "yellow",
+  "GOSH": "yellow",
+  "GOD": "yellow",
+  "WOW": "yellow",
+  "BRO": "yellow",
+  "CHAT": "yellow",
+  "WAIT": "yellow",
+  "WHAT": "yellow",
+  "YO": "yellow",
+  "HOLY": "yellow",
+  "BRUH": "yellow",
+  "HUH": "yellow",
+  "GTA": "green",
+  "SIX": "green",
+  "6": "green",
+  "VI": "green",
+  "GOOD": "green",
+  "INSANE": "green",
+  "CRAZY": "green",
+  "PLAYING": "green",
+  "GAME": "green",
+  "FINALLY": "green",
+  "YES": "green",
+  "GRAPHICS": "green",
+  "BEAUTIFUL": "green",
+  "GO": "green",
+  "FIRE": "green",
+  "REAL": "green",
+  "WE": "green",
+  "W": "green",
+  "NO": "red",
+  "NAH": "red",
+  "CAN'T": "red",
+  "PLEASE": "red",
+  "STOP": "red",
+  "RUN": "red",
+  "COPS": "red",
+  "POLICE": "red",
+  "DEAD": "red",
+  "DIED": "red"
+ },
+ "hook_size": 80,
+ "note_size": 92,
+ "sfx_dirs": [
+  "/home/claude/gtaday/sfx_user_safe",
+  "/home/claude/studio/clipper/sfx/made",
+  "/home/claude/studio/clipper/sfx/drive",
+  "/home/claude/studio/clipper/sfx/cc0"
+ ],
+ "trans_sfx_gain": 0.25,
+ "layout": "blur",
+ "zoom": 1.2,
+ "title_png": "/home/claude/gtaday/titles/title_21b4783e1f.png",
+ "music": {
+  "file": "/home/claude/studio/clipper/bgm/funny/sneaky_snitch.mp3",
+  "gain": 0.06,
+  "from": 0
+ },
+ "clips": [
+  {
+   "title": "Kai Cenat's Super Glue Gingerbread House Won on AMP Day 3 😳 #kaicenat #amp #shorts",
+   "hook": "",
+   "ranges": [
+    [
+     3.8,
+     5.6
+    ],
+    [
+     11.6,
+     15.2
+    ],
+    [
+     29.1,
+     31.0
+    ],
+    [
+     33.8,
+     46.7
+    ],
+    [
+     50.0,
+     56.0
+    ]
+   ],
+   "notes": [
+    {
+     "src_t": 4.2,
+     "text": "SUPER GLUE 🧴",
+     "color": "yellow",
+     "dur": 1.3,
+     "y": 0.37,
+     "rot": -3
+    },
+    {
+     "src_t": 44.0,
+     "text": "THE WINNER IS...",
+     "color": "red",
+     "dur": 1.6,
+     "y": 0.37,
+     "rot": -3
+    }
+   ],
+   "stickers": [
+    {
+     "src_t": 53.5,
+     "emoji": "😳",
+     "pos": [
+      0.74,
+      0.33
+     ],
+     "size": 210,
+     "dur": 1.4
+    }
+   ],
+   "fx": [],
+   "sfx": [
+    {
+     "src_t": 51.5,
+     "name": "tadaa",
+     "gain": 0.3
+    }
+   ],
+   "bleep": [],
+   "max_len": 59,
+   "min_len": 6,
+   "max_untouched": 12.0,
+   "jump_cuts": false,
+   "teaser": [
+    51.0,
+    54.0
+   ]
+  }
+ ]
+}

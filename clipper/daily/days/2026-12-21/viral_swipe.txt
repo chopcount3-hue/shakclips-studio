@@ -1,0 +1,63 @@
+
+  152 videos across 11 channels, outliers at 2.0x or better
+
+    104.34x     12,104  vs       116 median   SpeedClipsTV           IShowSpeed Plays SHREK HORROR HOTEL 2☠️
+            Unclassified
+    22.79x    816,098  vs    35,808 median   NeverMissClip          clips that made Micah Richards famous
+            Unclassified
+    15.84x    567,096  vs    35,808 median   NeverMissClip          Zlatan Ibrahimović Best Moments Compilation 2026😂
+            Unclassified
+    15.82x  4,588,556  vs   290,060 median   Druski                 Coulda Been Records GOSPEL Auditions hosted by Drusk
+            Unclassified
+    13.97x  3,765,082  vs   269,503 median   SIGMA SPEEDY           Everytime Speed Becomes a Meme
+            Unclassified
+    12.24x  2,989,637  vs   244,259 median   SpeedUniverse          iShowSpeed reacts to Fan Art.. ft. Jamal
+            Unclassified
+    11.24x    402,472  vs    35,808 median   NeverMissClip          Diamond Gym Best Moments Compilation 2026
+            Unclassified
+    10.23x    166,709  vs    16,296 median   Concludely             Chrisean shows the  Progress JR. Has Made from going
+            Unclassified
+     9.99x  2,439,645  vs   244,259 median   SpeedUniverse          iShowSpeed's First Time Playing GTA 6!
+            Unclassified
+     9.76x      1,132  vs       116 median   SpeedClipsTV           7 Guinness World Records😱
+            The List
+     7.80x  3,743,885  vs   480,022 median   Kai Cenat Live         BUILDING A TREEHOUSE WITH AMP AGAIN...
+            Unclassified
+     7.17x  1,751,672  vs   244,259 median   SpeedUniverse          ISHOWSPEED Vs. CHINA'S CRAZIEST ROBOTS!
+            The Comparison
+     6.72x  1,948,879  vs   290,060 median   Druski                 JUST HOLDING UP THE MIRROR 🤷🏾‍♂️😂 #shorts
+            Unclassified
+     6.27x  1,818,930  vs   290,060 median   Druski                 JUST CALLING IT HOW I SEE IT 😂😭 #shorts
+            Unclassified
+     6.20x  1,670,367  vs   269,503 median   SIGMA SPEEDY           Everytime Speed and Kai Arguing
+            Unclassified
+     6.13x  1,779,492  vs   290,060 median   Druski                 I know the check they give yall #shorts
+            Unclassified
+     5.42x  1,460,818  vs   269,503 median   SIGMA SPEEDY           Everytime Speed Went Error
+            Unclassified
+     5.36x    192,040  vs    35,808 median   NeverMissClip          Theo Von Funniest Moments Compilation 2026
+            Unclassified
+     5.25x     85,632  vs    16,296 median   Concludely             Chrisean was left in TEARS after JR. Said “I Love Yo
+            Unclassified
+     5.17x  1,394,554  vs   269,503 median   SIGMA SPEEDY           Everytime Speed Computer Attacked Him
+            Unclassified
+     4.93x    176,673  vs    35,808 median   NeverMissClip          Henry, Micah, Carragher &amp; Kate being the funnies
+            Unclassified
+     4.81x    408,914  vs    85,063 median   Live Speedy            IShowSpeed &amp; Jamal Doing The Viral Chinese HaiDi
+            Unclassified
+     4.61x        535  vs       116 median   SpeedClipsTV           IShowSpeed Got CHASED By SPIRIT OF DEATH 💀😂
+            Unclassified
+     4.46x  1,293,318  vs   290,060 median   Druski                 He wanna pay full price #shorts
+            Unclassified
+     4.05x  1,941,758  vs   480,022 median   Kai Cenat Live         🎁BEAUTIFUL SATURDAY🎁
+            Unclassified
+
+  skipped 1 channel(s) with under 4 videos collected - a median off one or
+  two videos is not a median: treyy live (3)
+
+  formulas among the outliers
+    41x  Unclassified
+     1x  The List
+     1x  The Comparison
+     1x  The Impossible Claim
+
