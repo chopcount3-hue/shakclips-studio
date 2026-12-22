@@ -1,0 +1,59 @@
+
+  155 videos across 11 channels, outliers at 2.0x or better
+
+    106.89x     12,399  vs       116 median   SpeedClipsTV           IShowSpeed Plays SHREK HORROR HOTEL 2☠️
+            Unclassified
+    31.13x    818,769  vs    26,298 median   NeverMissClip          clips that made Micah Richards famous
+            Unclassified
+    28.51x    124,560  vs     4,369 median   Carlos Sausage         Ishowspeed Funniest Moments You Missed! Compilation 
+            Unclassified
+    28.11x  1,388,508  vs    49,404 median   Speedy Boykins         iShowSpeed &amp; Jamal BREAK CHARACTER After Rudi Ca
+            Unclassified
+    21.69x  1,157,839  vs    53,375 median   Live Speedy            IShowSpeed &amp; Jamal Doing The Viral Chinese HaiDi
+            Unclassified
+    15.52x    408,027  vs    26,298 median   NeverMissClip          Diamond Gym Best Moments Compilation 2026
+            Unclassified
+    14.05x  3,837,933  vs   273,130 median   SIGMA SPEEDY           Everytime Speed Becomes a Meme
+            Unclassified
+    12.24x  2,999,070  vs   244,933 median   SpeedUniverse          iShowSpeed reacts to Fan Art.. ft. Jamal
+            Unclassified
+    11.21x    598,494  vs    53,375 median   Live Speedy            iShowSpeed Returns To JAPAN!
+            Unclassified
+    10.02x  2,454,217  vs   244,933 median   SpeedUniverse          iShowSpeed's First Time Playing GTA 6!
+            Unclassified
+     9.76x      1,132  vs       116 median   SpeedClipsTV           7 Guinness World Records😱
+            The List
+     9.27x     40,515  vs     4,369 median   Carlos Sausage         Ranking Ishowspeed Live Stream Moments 1  #ishowspee
+            Unclassified
+     7.99x     61,790  vs     7,733 median   Concludely             Chrisean shows the daily struggles of eating dinner 
+            Unclassified
+     7.51x    197,620  vs    26,298 median   NeverMissClip          Henry, Micah, Carragher &amp; Kate being the funnies
+            Unclassified
+     7.49x     57,887  vs     7,733 median   Concludely             Ashley tells Blueface that his dogs should be kept i
+            Unclassified
+     7.39x  1,811,154  vs   244,933 median   SpeedUniverse          ISHOWSPEED Vs. CHINA'S CRAZIEST ROBOTS!
+            The Comparison
+     7.39x    194,262  vs    26,298 median   NeverMissClip          Theo Von Funniest Moments Compilation 2026
+            Unclassified
+     6.19x    305,597  vs    49,404 median   Speedy Boykins         iShowSpeed HELPS A Kid Getting BULLIED At A High Sch
+            Unclassified
+     6.15x  1,679,184  vs   273,130 median   SIGMA SPEEDY           Everytime Speed and Kai Arguing
+            Unclassified
+     6.14x    327,981  vs    53,375 median   Live Speedy            iShowSpeed Returns To HONG KONG!
+            Unclassified
+     6.04x     46,727  vs     7,733 median   Concludely             Ashley was HEATED after Blueface flew out her ex Bes
+            Unclassified
+     5.94x  22,395,831  vs 3,770,168 median   KingProds              IShowSpeed Most Viewed Setup Dives!
+            Unclassified
+     5.58x     43,124  vs     7,733 median   Concludely             Blueface CRASHED OUT and sent his 3 cameraman home a
+            Unclassified
+     5.49x    271,061  vs    49,404 median   Speedy Boykins         iShowSpeed Meets BILLIONAIRE Boston Celtics CO-OWNER
+            Unclassified
+     5.37x  1,465,934  vs   273,130 median   SIGMA SPEEDY           Everytime Speed Went Error
+            Unclassified
+
+  formulas among the outliers
+    39x  Unclassified
+     2x  The Comparison
+     1x  The List
+

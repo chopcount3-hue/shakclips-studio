@@ -1,0 +1,105 @@
+{
+ "source": "/home/claude/gtaday/clips/agent00_m13.mp4",
+ "transcript": "/home/claude/gtaday/tx/agent00_m13.fixed.json",
+ "asr": "",
+ "min_word_prob": 0.5,
+ "min_narration": 0,
+ "cap_mode": "single",
+ "cap_size": 132,
+ "cap_colors": {
+  "OH": "yellow",
+  "MY": "yellow",
+  "GOSH": "yellow",
+  "GOD": "yellow",
+  "WOW": "yellow",
+  "BRO": "yellow",
+  "CHAT": "yellow",
+  "WAIT": "yellow",
+  "WHAT": "yellow",
+  "YO": "yellow",
+  "HOLY": "yellow",
+  "BRUH": "yellow",
+  "HUH": "yellow",
+  "GTA": "green",
+  "SIX": "green",
+  "6": "green",
+  "VI": "green",
+  "GOOD": "green",
+  "INSANE": "green",
+  "CRAZY": "green",
+  "PLAYING": "green",
+  "GAME": "green",
+  "FINALLY": "green",
+  "YES": "green",
+  "GRAPHICS": "green",
+  "BEAUTIFUL": "green",
+  "GO": "green",
+  "FIRE": "green",
+  "REAL": "green",
+  "WE": "green",
+  "W": "green",
+  "NO": "red",
+  "NAH": "red",
+  "CAN'T": "red",
+  "PLEASE": "red",
+  "STOP": "red",
+  "RUN": "red",
+  "COPS": "red",
+  "POLICE": "red",
+  "DEAD": "red",
+  "DIED": "red"
+ },
+ "hook_size": 80,
+ "note_size": 92,
+ "sfx_dirs": [
+  "/home/claude/gtaday/sfx_user_safe",
+  "/home/claude/studio/clipper/sfx/made",
+  "/home/claude/studio/clipper/sfx/drive",
+  "/home/claude/studio/clipper/sfx/cc0"
+ ],
+ "trans_sfx_gain": 0.0,
+ "layout": "blur",
+ "zoom": 1.0,
+ "clips": [
+  {
+   "title": "Duke Dennis Went for a Jog in the Middle of the Food Challenge 🏃",
+   "hook": "",
+   "ranges": [
+    [
+     10.8,
+     12.6
+    ],
+    [
+     16.2,
+     22.3
+    ],
+    [
+     28.8,
+     32.1
+    ],
+    [
+     52.0,
+     60.0
+    ],
+    [
+     79.0,
+     84.0
+    ]
+   ],
+   "notes": [],
+   "stickers": [],
+   "fx": [],
+   "sfx": [],
+   "bleep": [
+    [
+     16.49,
+     16.91
+    ]
+   ],
+   "max_len": 59,
+   "min_len": 6,
+   "max_untouched": 999.0,
+   "jump_cuts": false
+  }
+ ]
+}
