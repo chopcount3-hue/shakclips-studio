@@ -1,0 +1,97 @@
+{
+ "source": "/home/claude/gtaday/clips/agent00_m05.mp4",
+ "transcript": "/home/claude/gtaday/tx/agent00_m05.fixed.json",
+ "asr": "",
+ "min_word_prob": 0.5,
+ "min_narration": 0,
+ "cap_mode": "single",
+ "cap_size": 132,
+ "cap_colors": {
+  "OH": "yellow",
+  "MY": "yellow",
+  "GOSH": "yellow",
+  "GOD": "yellow",
+  "WOW": "yellow",
+  "BRO": "yellow",
+  "CHAT": "yellow",
+  "WAIT": "yellow",
+  "WHAT": "yellow",
+  "YO": "yellow",
+  "HOLY": "yellow",
+  "BRUH": "yellow",
+  "HUH": "yellow",
+  "GTA": "green",
+  "SIX": "green",
+  "6": "green",
+  "VI": "green",
+  "GOOD": "green",
+  "INSANE": "green",
+  "CRAZY": "green",
+  "PLAYING": "green",
+  "GAME": "green",
+  "FINALLY": "green",
+  "YES": "green",
+  "GRAPHICS": "green",
+  "BEAUTIFUL": "green",
+  "GO": "green",
+  "FIRE": "green",
+  "REAL": "green",
+  "WE": "green",
+  "W": "green",
+  "NO": "red",
+  "NAH": "red",
+  "CAN'T": "red",
+  "PLEASE": "red",
+  "STOP": "red",
+  "RUN": "red",
+  "COPS": "red",
+  "POLICE": "red",
+  "DEAD": "red",
+  "DIED": "red"
+ },
+ "hook_size": 80,
+ "note_size": 92,
+ "sfx_dirs": [
+  "/home/claude/gtaday/sfx_user_safe",
+  "/home/claude/studio/clipper/sfx/made",
+  "/home/claude/studio/clipper/sfx/drive",
+  "/home/claude/studio/clipper/sfx/cc0"
+ ],
+ "trans_sfx_gain": 0.0,
+ "layout": "blur",
+ "zoom": 1.1,
+ "clips": [
+  {
+   "title": "Davis Tried to Ride a Shopping Cart at Kroger 💀",
+   "hook": "",
+   "ranges": [
+    [
+     47.6,
+     58.3
+    ],
+    [
+     69.9,
+     76.8
+    ],
+    [
+     82.6,
+     83.6
+    ]
+   ],
+   "notes": [],
+   "stickers": [],
+   "fx": [],
+   "sfx": [],
+   "bleep": [
+    [
+     56.64,
+     57.14
+    ]
+   ],
+   "max_len": 59,
+   "min_len": 6,
+   "max_untouched": 999.0,
+   "jump_cuts": false
+  }
+ ]
+}
