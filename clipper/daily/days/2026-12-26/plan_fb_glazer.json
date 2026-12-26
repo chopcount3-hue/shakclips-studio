@@ -1,0 +1,109 @@
+{
+ "source": "/home/claude/gtaday/clips/agentw_480.mp4",
+ "transcript": "/home/claude/gtaday/tx/agentw_480.fixed.json",
+ "asr": "",
+ "min_word_prob": 0.5,
+ "min_narration": 0,
+ "cap_mode": "single",
+ "cap_size": 132,
+ "cap_colors": {
+  "OH": "yellow",
+  "MY": "yellow",
+  "GOSH": "yellow",
+  "GOD": "yellow",
+  "WOW": "yellow",
+  "BRO": "yellow",
+  "CHAT": "yellow",
+  "WAIT": "yellow",
+  "WHAT": "yellow",
+  "YO": "yellow",
+  "HOLY": "yellow",
+  "BRUH": "yellow",
+  "HUH": "yellow",
+  "GTA": "green",
+  "SIX": "green",
+  "6": "green",
+  "VI": "green",
+  "GOOD": "green",
+  "INSANE": "green",
+  "CRAZY": "green",
+  "PLAYING": "green",
+  "GAME": "green",
+  "FINALLY": "green",
+  "YES": "green",
+  "GRAPHICS": "green",
+  "BEAUTIFUL": "green",
+  "GO": "green",
+  "FIRE": "green",
+  "REAL": "green",
+  "WE": "green",
+  "W": "green",
+  "NO": "red",
+  "NAH": "red",
+  "CAN'T": "red",
+  "PLEASE": "red",
+  "STOP": "red",
+  "RUN": "red",
+  "COPS": "red",
+  "POLICE": "red",
+  "DEAD": "red",
+  "DIED": "red"
+ },
+ "hook_size": 80,
+ "note_size": 92,
+ "sfx_dirs": [
+  "/home/claude/gtaday/sfx_user_safe",
+  "/home/claude/studio/clipper/sfx/made",
+  "/home/claude/studio/clipper/sfx/drive",
+  "/home/claude/studio/clipper/sfx/cc0"
+ ],
+ "trans_sfx_gain": 0.0,
+ "layout": "blur",
+ "zoom": 1.0,
+ "clips": [
+  {
+   "title": "Agent00 Found Duke Dennis on His Mods' Christmas Slide 👀",
+   "hook": "",
+   "ranges": [
+    [
+     2.7,
+     14.2
+    ],
+    [
+     16.4,
+     25.1
+    ],
+    [
+     27.4,
+     31.2
+    ],
+    [
+     39.6,
+     48.1
+    ]
+   ],
+   "notes": [],
+   "stickers": [],
+   "fx": [],
+   "sfx": [],
+   "bleep": [
+    [
+     30.67,
+     30.99
+    ],
+    [
+     42.85,
+     43.35
+    ],
+    [
+     45.03,
+     45.33
+    ]
+   ],
+   "max_len": 59,
+   "min_len": 6,
+   "max_untouched": 999.0,
+   "jump_cuts": false
+  }
+ ]
+}

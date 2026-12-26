@@ -1,0 +1,64 @@
+
+  143 videos across 11 channels, outliers at 2.0x or better
+
+    112.14x     13,232  vs       118 median   SpeedClipsTV           IShowSpeed Plays SHREK HORROR HOTEL 2☠️
+            Unclassified
+    36.70x  1,709,266  vs    46,573 median   Live Speedy            IShowSpeed Watching A Fan Run Straight Into A Pole W
+            Unclassified
+    17.19x    825,361  vs    48,007 median   NeverMissClip          clips that made Micah Richards famous
+            Unclassified
+    14.70x  4,225,050  vs   287,377 median   SIGMA SPEEDY           Everytime Speed Becomes a Meme
+            Unclassified
+    12.35x  3,046,786  vs   246,752 median   SpeedUniverse          iShowSpeed reacts to Fan Art.. ft. Jamal
+            Unclassified
+    11.42x    206,497  vs    18,076 median   Concludely             Neveah was Ungrateful after Blueface GIFTED her a $1
+            The Statistic
+    10.15x  2,504,499  vs   246,752 median   SpeedUniverse          iShowSpeed's First Time Playing GTA 6!
+            Unclassified
+     9.59x      1,132  vs       118 median   SpeedClipsTV           7 Guinness World Records😱
+            The List
+     9.41x    438,458  vs    46,573 median   Live Speedy            iShowSpeed Returns To SINGAPORE!
+            Unclassified
+     9.05x    434,241  vs    48,007 median   NeverMissClip          Diamond Gym Best Moments Compilation 2026
+            Unclassified
+     7.97x  1,966,941  vs   246,752 median   SpeedUniverse          ISHOWSPEED Vs. CHINA'S CRAZIEST ROBOTS!
+            The Comparison
+     6.51x    302,682  vs    46,505 median   Speedy Boykins         iShowSpeed BREAKS CHARACTER After Jamal Accidentally
+            Unclassified
+     6.39x    297,533  vs    46,573 median   Live Speedy            IShowSpeed Meeting His Adorable Robot Doppelgängers
+            Unclassified
+     5.98x  1,717,970  vs   287,377 median   SIGMA SPEEDY           Everytime Speed and Kai Arguing
+            Unclassified
+     5.94x  22,400,595  vs 3,770,172 median   KingProds              IShowSpeed Most Viewed Setup Dives!
+            Unclassified
+     5.17x  1,485,550  vs   287,377 median   SIGMA SPEEDY           Everytime Speed Went Error
+            Unclassified
+     4.95x  1,422,880  vs   287,377 median   SIGMA SPEEDY           Everytime Speed Computer Attacked Him
+            Unclassified
+     4.85x    232,678  vs    48,007 median   NeverMissClip          Henry, Micah, Carragher &amp; Kate being the funnies
+            Unclassified
+     4.58x        540  vs       118 median   SpeedClipsTV           IShowSpeed Got CHASED By SPIRIT OF DEATH 💀😂
+            Unclassified
+     4.51x     81,605  vs    18,076 median   Concludely             Blueface And Stunna Girl make it OFFICIAL😭😳
+            Unclassified
+     4.23x    196,531  vs    46,505 median   Speedy Boykins         iShowSpeed Visits An INDIAN RESTAURANT In Singapore 
+            Unclassified
+     4.22x    202,439  vs    48,007 median   NeverMissClip          Theo Von Funniest Moments Compilation 2026
+            Unclassified
+     4.14x         29  vs         7 median   TwitchyMoments         Ray on Duke Dennis Mukbang😆
+            Unclassified
+     3.58x    166,587  vs    46,505 median   Speedy Boykins         iShowSpeed Meets A WORLD CHAMPION BEATBOXER In Singa
+            Unclassified
+     3.31x    950,943  vs   287,377 median   SIGMA SPEEDY           Everytime Speed Got Jumpscared
+            Unclassified
+
+  skipped 1 channel(s) with under 4 videos collected - a median off one or
+  two videos is not a median: treyy live (3)
+
+  formulas among the outliers
+    34x  Unclassified
+     1x  The Statistic
+     1x  The List
+     1x  The Comparison
+     1x  The Warning
+
