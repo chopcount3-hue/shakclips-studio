@@ -1,0 +1,62 @@
+
+  141 videos across 11 channels, outliers at 2.0x or better
+
+    115.19x     13,593  vs       118 median   SpeedClipsTV           IShowSpeed Plays SHREK HORROR HOTEL 2☠️
+            Unclassified
+    15.25x    827,612  vs    54,255 median   NeverMissClip          clips that made Micah Richards famous
+            Unclassified
+    14.78x  4,343,691  vs   293,857 median   SIGMA SPEEDY           Everytime Speed Becomes a Meme
+            Unclassified
+    14.17x  2,530,214  vs   178,539 median   SpeedUniverse          iShowSpeed's First Time Playing GTA 6!
+            Unclassified
+    11.50x  2,052,470  vs   178,539 median   SpeedUniverse          ISHOWSPEED Vs. CHINA'S CRAZIEST ROBOTS!
+            The Comparison
+     9.59x      1,132  vs       118 median   SpeedClipsTV           7 Guinness World Records😱
+            The List
+     9.33x    213,387  vs    22,865 median   Concludely             Neveah Pulled up to Blueface’s house trying to F1GHT
+            Unclassified
+     8.18x    443,698  vs    54,255 median   NeverMissClip          Diamond Gym Best Moments Compilation 2026
+            Unclassified
+     5.90x  1,733,119  vs   293,857 median   SIGMA SPEEDY           Everytime Speed and Kai Arguing
+            Unclassified
+     5.09x  1,495,902  vs   293,857 median   SIGMA SPEEDY           Everytime Speed Went Error
+            Unclassified
+     4.89x  1,435,717  vs   293,857 median   SIGMA SPEEDY           Everytime Speed Computer Attacked Him
+            Unclassified
+     4.60x        543  vs       118 median   SpeedClipsTV           IShowSpeed Got CHASED By SPIRIT OF DEATH 💀😂
+            Unclassified
+     4.45x  5,673,378  vs 1,274,886 median   Kai Cenat Live         Kai Cenat Finds Out What Some Random Kids Did To His
+            Unclassified
+     4.40x    238,726  vs    54,255 median   NeverMissClip          Henry, Micah, Carragher &amp; Kate being the funnies
+            Unclassified
+     4.14x         29  vs         7 median   TwitchyMoments         Ray on Duke Dennis Mukbang😆
+            Unclassified
+     3.80x    206,435  vs    54,255 median   NeverMissClip          Theo Von Funniest Moments Compilation 2026
+            Unclassified
+     3.29x         23  vs         7 median   TwitchyMoments         Kai Cenat Got A New IPhone From TMobile😎
+            Unclassified
+     3.26x    956,905  vs   293,857 median   SIGMA SPEEDY           Everytime Speed Got Jumpscared
+            Unclassified
+     3.00x         21  vs         7 median   TwitchyMoments         Ray Was Shocked After Hearing Fanum Speak Taiwanese 
+            Unclassified
+     2.86x      1,088  vs       381 median   ChiraGrind             THIS MEGA AGGRON TRICK ROOM TEAM is DOMINATING MASTE
+            Unclassified
+     2.49x        294  vs       118 median   SpeedClipsTV           ISHOWSPEED And JYNXZI FUNNY MOMENTS On FC26🤣
+            Unclassified
+     2.47x        291  vs       118 median   SpeedClipsTV           IShowSpeed KUNG FU Master JOURNEY In ZAMBIA 🇿🇲 
+            Unclassified
+     2.41x     38,606  vs    16,037 median   Kai Cenat Shorts       KAI CENAT'S WHOLE BOOTY WAS OUTSIDE 😂😂😂
+            Unclassified
+     2.39x    129,856  vs    54,255 median   NeverMissClip          Druski &amp; Bambi Funniest Moments Compilation 2026
+            Unclassified
+     2.35x     53,658  vs    22,865 median   Concludely             The SAD moment Nevaeh found out her cousin passed aw
+            Unclassified
+
+  skipped 2 channel(s) with under 4 videos collected - a median off one or
+  two videos is not a median: treyy live (3), HeClippin (3)
+
+  formulas among the outliers
+    27x  Unclassified
+     1x  The Comparison
+     1x  The List
+
