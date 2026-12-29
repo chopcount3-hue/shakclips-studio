@@ -25,6 +25,11 @@ head = a.title.split('#')[0]
 if re.search(r'(^|\s)1\s+[A-Za-z]', head):
     problems.append('title uses the "1 <thing>" template: say the actual thing ("Speed Gave a Stranger His Car Keys")')
 
+# 29 Dec: the only two Shorts with a teen age in the title ('Rakai Turned 18' 8 views @12 h, 'Caller Was 16' 29 @9 h)
+# never got the ~1k feed test. Any age under 21 in the packaging reads as a minor: keep ages out.
+if re.search(r'\b(turn(?:s|ed)?|was|is|age[ds]?|aged)\s+(1[0-9]|20|[1-9])\b|\b(1[0-9]|20|[1-9])\s*-?\s*(year|yr)s?\s*-?\s*old\b|\b(teen|minor|kid|child)\b', head, re.I):
+    problems.append('title gives an age under 21 or a minor word (29 Dec: both such Shorts got no feed test): leave ages out')
+
 rows = [r for r in csv.DictReader(open(os.path.join(D, 'posts.csv'))) if r.get('kind') == 'short' and r.get('video_id')]
 if rows:
     prev = emojis(rows[-1]['title'])
