@@ -7,7 +7,7 @@ P['fb_plate'] = plain('chrisnxtdoor_m09', "Davis Got His AMP Brother a Plate of 
 # before, so who has the most ...' -> 'do you guys check each other's followers?' -> 'It feels like day one'.
 R_FOL = [[0.0, 10.9], [16.0, 31.9], [37.4, 42.8], [51.5, 59.4], [60.7, 70.3]]
 P['fb_followers'] = plain('chrisnxtdoor_m10', "AMP's Therapist Asked Who Has the Most Followers 👀", R_FOL,
-    rep=clean('chrisnxtdoor_m10', R_FOL, {8.5: "own"}))
+    rep=clean('chrisnxtdoor_m10', R_FOL, {8.6: "own"}))
 # cdw_3540 (Chris VOD @0:59:00): after a roast she can't follow, the therapist: 'I totally don't understand half of what
 # he said ... I came to America 2010, I didn't speak English ... especially a curse word or slang'.
 R_ENG = [[12.8, 18.3], [22.6, 34.7]]
