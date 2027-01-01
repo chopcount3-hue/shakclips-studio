@@ -1,0 +1,202 @@
+[
+ {
+  "name": "agent00_m00",
+  "slug": null,
+  "vod": "2974310338",
+  "a": 150,
+  "b": 240,
+  "title": "wtf",
+  "viewCount": 362,
+  "durationSeconds": 90,
+  "language": "en",
+  "createdAt": "2026-12-31T20:01:14Z",
+  "shorts_ok": true,
+  "popular": true,
+  "broadcaster": {
+   "login": "agent00",
+   "displayName": "Agent00"
+  },
+  "stream_title": "I KNOW I SAID NO NEW CARS… BUT THIS ONE IS SPECIAL",
+  "peak": 205
+ },
+ {
+  "name": "agent00_m04",
+  "slug": null,
+  "vod": "2974310338",
+  "a": 2415,
+  "b": 2505,
+  "title": "WOAHHHH",
+  "viewCount": 46,
+  "durationSeconds": 90,
+  "language": "en",
+  "createdAt": "2026-12-31T20:01:14Z",
+  "shorts_ok": true,
+  "popular": true,
+  "broadcaster": {
+   "login": "agent00",
+   "displayName": "Agent00"
+  },
+  "stream_title": "I KNOW I SAID NO NEW CARS… BUT THIS ONE IS SPECIAL",
+  "peak": 2470
+ },
+ {
+  "name": "agent00_m11",
+  "slug": null,
+  "vod": "2974310338",
+  "a": 7450,
+  "b": 7505,
+  "title": "w motivation",
+  "viewCount": 20,
+  "durationSeconds": 55,
+  "language": "en",
+  "createdAt": "2026-12-31T20:01:14Z",
+  "shorts_ok": true,
+  "popular": true,
+  "broadcaster": {
+   "login": "agent00",
+   "displayName": "Agent00"
+  },
+  "stream_title": "I KNOW I SAID NO NEW CARS… BUT THIS ONE IS SPECIAL",
+  "peak": 7505
+ },
+ {
+  "name": "jynxzi_m02",
+  "slug": null,
+  "vod": "2974260911",
+  "a": 4035,
+  "b": 4125,
+  "title": "defeating hikaru",
+  "viewCount": 9,
+  "durationSeconds": 90,
+  "language": "en",
+  "createdAt": "2026-12-31T18:55:34Z",
+  "shorts_ok": true,
+  "popular": true,
+  "broadcaster": {
+   "login": "jynxzi",
+   "displayName": "Jynxzi"
+  },
+  "stream_title": "[730/730] 🚨 2 YEARS OF DAILY STREAMS 🚨 JYNXZI vs HIKARU NAKAMURA @ 3PM ET 🚨",
+  "peak": 4090
+ },
+ {
+  "name": "jynxzi_m04",
+  "slug": null,
+  "vod": "2974260911",
+  "a": 5635,
+  "b": 5725,
+  "title": "7 queens and still checkmated",
+  "viewCount": 17,
+  "durationSeconds": 90,
+  "language": "en",
+  "createdAt": "2026-12-31T18:55:34Z",
+  "shorts_ok": true,
+  "popular": true,
+  "broadcaster": {
+   "login": "jynxzi",
+   "displayName": "Jynxzi"
+  },
+  "stream_title": "[730/730] 🚨 2 YEARS OF DAILY STREAMS 🚨 JYNXZI vs HIKARU NAKAMURA @ 3PM ET 🚨",
+  "peak": 5690
+ },
+ {
+  "name": "jynxzi_m05",
+  "slug": null,
+  "vod": "2974260911",
+  "a": 6345,
+  "b": 6435,
+  "title": "chat peak",
+  "viewCount": 0,
+  "durationSeconds": 90,
+  "language": "en",
+  "createdAt": "2026-12-31T18:55:34Z",
+  "shorts_ok": true,
+  "popular": true,
+  "broadcaster": {
+   "login": "jynxzi",
+   "displayName": "Jynxzi"
+  },
+  "stream_title": "[730/730] 🚨 2 YEARS OF DAILY STREAMS 🚨 JYNXZI vs HIKARU NAKAMURA @ 3PM ET 🚨",
+  "peak": 6400
+ },
+ {
+  "name": "jynxzi_m06",
+  "slug": null,
+  "vod": "2974260911",
+  "a": 8370,
+  "b": 8460,
+  "title": "chat peak",
+  "viewCount": 0,
+  "durationSeconds": 90,
+  "language": "en",
+  "createdAt": "2026-12-31T18:55:34Z",
+  "shorts_ok": true,
+  "popular": true,
+  "broadcaster": {
+   "login": "jynxzi",
+   "displayName": "Jynxzi"
+  },
+  "stream_title": "[730/730] 🚨 2 YEARS OF DAILY STREAMS 🚨 JYNXZI vs HIKARU NAKAMURA @ 3PM ET 🚨",
+  "peak": 8425
+ },
+ {
+  "name": "jynxzi_m13",
+  "slug": null,
+  "vod": "2974260911",
+  "a": 14340,
+  "b": 14430,
+  "title": "36454838659839",
+  "viewCount": 20,
+  "durationSeconds": 90,
+  "language": "en",
+  "createdAt": "2026-12-31T18:55:34Z",
+  "shorts_ok": true,
+  "popular": true,
+  "broadcaster": {
+   "login": "jynxzi",
+   "displayName": "Jynxzi"
+  },
+  "stream_title": "[730/730] 🚨 2 YEARS OF DAILY STREAMS 🚨 JYNXZI vs HIKARU NAKAMURA @ 3PM ET 🚨",
+  "peak": 14395
+ },
+ {
+  "name": "c30_m09",
+  "slug": null,
+  "vod": "2972785726",
+  "a": 14670,
+  "b": 14760,
+  "title": "don’t speak too soon",
+  "viewCount": 165,
+  "durationSeconds": 90,
+  "language": "en",
+  "createdAt": "2026-12-30T03:03:11Z",
+  "shorts_ok": true,
+  "popular": true,
+  "broadcaster": {
+   "login": "caseoh_",
+   "displayName": "caseoh_"
+  },
+  "stream_title": "🟨LOSING MY MIND🟨",
+  "peak": 14725
+ },
+ {
+  "name": "c30_w11790",
+  "slug": null,
+  "vod": "2972785726",
+  "a": 11790,
+  "b": 11880,
+  "title": "woman elevator",
+  "viewCount": 7998,
+  "durationSeconds": 90,
+  "language": "en",
+  "createdAt": "2026-12-30T03:03:11Z",
+  "shorts_ok": true,
+  "popular": true,
+  "broadcaster": {
+   "login": "caseoh_",
+   "displayName": "caseoh_"
+  },
+  "stream_title": "🟨LOSING MY MIND🟨",
+  "peak": 11830
+ }
+]

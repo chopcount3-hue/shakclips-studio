@@ -1,0 +1,162 @@
+{
+ "source": "/home/claude/gtaday/clips/jynxzi_m04.mp4",
+ "transcript": "/home/claude/gtaday/tx/jynxzi_m04.fixed.json",
+ "asr": "",
+ "min_word_prob": 0.5,
+ "min_narration": 0,
+ "cap_mode": "single",
+ "cap_size": 132,
+ "cap_colors": {
+  "OH": "yellow",
+  "MY": "yellow",
+  "GOSH": "yellow",
+  "GOD": "yellow",
+  "WOW": "yellow",
+  "BRO": "yellow",
+  "CHAT": "yellow",
+  "WAIT": "yellow",
+  "WHAT": "yellow",
+  "YO": "yellow",
+  "HOLY": "yellow",
+  "BRUH": "yellow",
+  "HUH": "yellow",
+  "GTA": "green",
+  "SIX": "green",
+  "6": "green",
+  "VI": "green",
+  "GOOD": "green",
+  "INSANE": "green",
+  "CRAZY": "green",
+  "PLAYING": "green",
+  "GAME": "green",
+  "FINALLY": "green",
+  "YES": "green",
+  "GRAPHICS": "green",
+  "BEAUTIFUL": "green",
+  "GO": "green",
+  "FIRE": "green",
+  "REAL": "green",
+  "WE": "green",
+  "W": "green",
+  "NO": "red",
+  "NAH": "red",
+  "CAN'T": "red",
+  "PLEASE": "red",
+  "STOP": "red",
+  "RUN": "red",
+  "COPS": "red",
+  "POLICE": "red",
+  "DEAD": "red",
+  "DIED": "red"
+ },
+ "hook_size": 80,
+ "note_size": 92,
+ "sfx_dirs": [
+  "/home/claude/gtaday/sfx_user_safe",
+  "/home/claude/studio/clipper/sfx/made",
+  "/home/claude/studio/clipper/sfx/drive",
+  "/home/claude/studio/clipper/sfx/cc0"
+ ],
+ "trans_sfx_gain": 0.25,
+ "layout": "blur",
+ "zoom": 1.0,
+ "title_png": "/home/claude/gtaday/titles/title_2b3f1fe3f9.png",
+ "music": {
+  "file": "/home/claude/studio/clipper/bgm/funny/sneaky_snitch.mp3",
+  "gain": 0.06,
+  "from": 0
+ },
+ "clips": [
+  {
+   "title": "Jynxzi Had 7 Queens. Hikaru Still Won. 😬 #jynxzi #hikaru #chess #shorts",
+   "hook": "",
+   "ranges": [
+    [
+     0.0,
+     2.9
+    ],
+    [
+     16.4,
+     18.8
+    ],
+    [
+     21.1,
+     22.5
+    ],
+    [
+     28.0,
+     28.9
+    ],
+    [
+     39.6,
+     41.0
+    ],
+    [
+     42.8,
+     44.4
+    ],
+    [
+     46.0,
+     50.0
+    ],
+    [
+     51.4,
+     53.4
+    ],
+    [
+     56.4,
+     57.7
+    ],
+    [
+     59.6,
+     63.3
+    ]
+   ],
+   "notes": [
+    {
+     "src_t": 0.5,
+     "text": "STILL UP MATERIAL",
+     "color": "yellow",
+     "dur": 1.5,
+     "y": 0.37,
+     "rot": -3
+    },
+    {
+     "src_t": 43.0,
+     "text": "\"IS THIS IT?\"",
+     "color": "red",
+     "dur": 1.4,
+     "y": 0.37,
+     "rot": -3
+    }
+   ],
+   "stickers": [],
+   "fx": [
+    {
+     "src_t": 47.0,
+     "type": "hold:0.870:0.820:1.80"
+    },
+    {
+     "src_t": 52.0,
+     "type": "hold:0.870:0.820:1.90"
+    }
+   ],
+   "sfx": [
+    {
+     "src_t": 44.0,
+     "name": "oh_no",
+     "gain": 0.3
+    }
+   ],
+   "bleep": [],
+   "max_len": 59,
+   "min_len": 6,
+   "max_untouched": 12.0,
+   "jump_cuts": false,
+   "teaser": [
+    46.0,
+    48.9
+   ]
+  }
+ ]
+}
