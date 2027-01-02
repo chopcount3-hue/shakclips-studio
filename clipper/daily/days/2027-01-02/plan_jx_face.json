@@ -1,0 +1,162 @@
+{
+ "source": "/home/claude/gtaday/clips/jxw_1030.mp4",
+ "transcript": "/home/claude/gtaday/tx/jxw_1030.fixed.json",
+ "asr": "",
+ "min_word_prob": 0.5,
+ "min_narration": 0,
+ "cap_mode": "single",
+ "cap_size": 132,
+ "cap_colors": {
+  "OH": "yellow",
+  "MY": "yellow",
+  "GOSH": "yellow",
+  "GOD": "yellow",
+  "WOW": "yellow",
+  "BRO": "yellow",
+  "CHAT": "yellow",
+  "WAIT": "yellow",
+  "WHAT": "yellow",
+  "YO": "yellow",
+  "HOLY": "yellow",
+  "BRUH": "yellow",
+  "HUH": "yellow",
+  "GTA": "green",
+  "SIX": "green",
+  "6": "green",
+  "VI": "green",
+  "GOOD": "green",
+  "INSANE": "green",
+  "CRAZY": "green",
+  "PLAYING": "green",
+  "GAME": "green",
+  "FINALLY": "green",
+  "YES": "green",
+  "GRAPHICS": "green",
+  "BEAUTIFUL": "green",
+  "GO": "green",
+  "FIRE": "green",
+  "REAL": "green",
+  "WE": "green",
+  "W": "green",
+  "NO": "red",
+  "NAH": "red",
+  "CAN'T": "red",
+  "PLEASE": "red",
+  "STOP": "red",
+  "RUN": "red",
+  "COPS": "red",
+  "POLICE": "red",
+  "DEAD": "red",
+  "DIED": "red"
+ },
+ "hook_size": 80,
+ "note_size": 92,
+ "sfx_dirs": [
+  "/home/claude/gtaday/sfx_user_safe",
+  "/home/claude/studio/clipper/sfx/made",
+  "/home/claude/studio/clipper/sfx/drive",
+  "/home/claude/studio/clipper/sfx/cc0"
+ ],
+ "trans_sfx_gain": 0.25,
+ "layout": "blur",
+ "zoom": 1.25,
+ "title_png": "/home/claude/gtaday/titles/title_7601f56965.png",
+ "music": {
+  "file": "/home/claude/studio/clipper/bgm/funny/quirky_dog.mp3",
+  "gain": 0.05,
+  "from": 0
+ },
+ "clips": [
+  {
+   "title": "Jynxzi's First Stream of 2027 Started With an AI Face 😂 #jynxzi #shorts",
+   "hook": "",
+   "ranges": [
+    [
+     0.0,
+     2.9
+    ],
+    [
+     3.6,
+     5.9
+    ],
+    [
+     7.9,
+     9.5
+    ],
+    [
+     11.1,
+     13.2
+    ],
+    [
+     13.5,
+     15.0
+    ],
+    [
+     16.1,
+     19.5
+    ],
+    [
+     19.7,
+     22.0
+    ],
+    [
+     23.0,
+     24.9
+    ],
+    [
+     27.7,
+     31.0
+    ],
+    [
+     33.7,
+     34.6
+    ]
+   ],
+   "notes": [
+    {
+     "src_t": 8.3,
+     "text": "\"CAN I LOOK LIKE A PERSON?\"",
+     "color": "yellow",
+     "dur": 1.2,
+     "y": 0.37,
+     "rot": -3
+    },
+    {
+     "src_t": 29.0,
+     "text": "LOOK AT THE MUG",
+     "color": "red",
+     "dur": 1.5,
+     "y": 0.37,
+     "rot": -3
+    }
+   ],
+   "stickers": [],
+   "fx": [],
+   "sfx": [
+    {
+     "src_t": 22.0,
+     "name": "funny_laugh_2",
+     "gain": 0.3
+    }
+   ],
+   "bleep": [
+    [
+     4.99,
+     5.57
+    ],
+    [
+     21.43,
+     21.81
+    ]
+   ],
+   "max_len": 59,
+   "min_len": 6,
+   "max_untouched": 12.0,
+   "jump_cuts": false,
+   "teaser": [
+    19.7,
+    22.6
+   ]
+  }
+ ]
+}

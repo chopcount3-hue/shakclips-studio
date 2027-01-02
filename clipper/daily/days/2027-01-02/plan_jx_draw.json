@@ -1,0 +1,171 @@
+{
+ "source": "/home/claude/gtaday/clips/jynxzi_m09.mp4",
+ "transcript": "/home/claude/gtaday/tx/jynxzi_m09.fixed.json",
+ "asr": "",
+ "min_word_prob": 0.5,
+ "min_narration": 0,
+ "cap_mode": "single",
+ "cap_size": 132,
+ "cap_colors": {
+  "OH": "yellow",
+  "MY": "yellow",
+  "GOSH": "yellow",
+  "GOD": "yellow",
+  "WOW": "yellow",
+  "BRO": "yellow",
+  "CHAT": "yellow",
+  "WAIT": "yellow",
+  "WHAT": "yellow",
+  "YO": "yellow",
+  "HOLY": "yellow",
+  "BRUH": "yellow",
+  "HUH": "yellow",
+  "GTA": "green",
+  "SIX": "green",
+  "6": "green",
+  "VI": "green",
+  "GOOD": "green",
+  "INSANE": "green",
+  "CRAZY": "green",
+  "PLAYING": "green",
+  "GAME": "green",
+  "FINALLY": "green",
+  "YES": "green",
+  "GRAPHICS": "green",
+  "BEAUTIFUL": "green",
+  "GO": "green",
+  "FIRE": "green",
+  "REAL": "green",
+  "WE": "green",
+  "W": "green",
+  "NO": "red",
+  "NAH": "red",
+  "CAN'T": "red",
+  "PLEASE": "red",
+  "STOP": "red",
+  "RUN": "red",
+  "COPS": "red",
+  "POLICE": "red",
+  "DEAD": "red",
+  "DIED": "red"
+ },
+ "hook_size": 80,
+ "note_size": 92,
+ "sfx_dirs": [
+  "/home/claude/gtaday/sfx_user_safe",
+  "/home/claude/studio/clipper/sfx/made",
+  "/home/claude/studio/clipper/sfx/drive",
+  "/home/claude/studio/clipper/sfx/cc0"
+ ],
+ "trans_sfx_gain": 0.25,
+ "layout": "blur",
+ "zoom": 1.0,
+ "title_png": "/home/claude/gtaday/titles/title_5d54c83325.png",
+ "music": {
+  "file": "/home/claude/studio/clipper/bgm/funny/sneaky_snitch.mp3",
+  "gain": 0.05,
+  "from": 0
+ },
+ "clips": [
+  {
+   "title": "Jynxzi Was Up 3 Material and Begged for a Draw 🤯 #jynxzi #chess #shorts",
+   "hook": "",
+   "ranges": [
+    [
+     1.8,
+     3.2
+    ],
+    [
+     12.6,
+     15.0
+    ],
+    [
+     20.8,
+     21.8
+    ],
+    [
+     37.2,
+     39.1
+    ],
+    [
+     46.3,
+     48.3
+    ],
+    [
+     52.6,
+     54.2
+    ],
+    [
+     56.6,
+     58.4
+    ],
+    [
+     63.7,
+     66.1
+    ],
+    [
+     79.0,
+     82.1
+    ],
+    [
+     83.3,
+     84.5
+    ]
+   ],
+   "notes": [
+    {
+     "src_t": 47.0,
+     "text": "\"CAN WE PLEASE DRAW?\"",
+     "color": "yellow",
+     "dur": 1.2,
+     "y": 0.37,
+     "rot": -3
+    },
+    {
+     "src_t": 53.0,
+     "text": "UP 3 MATERIAL",
+     "color": "red",
+     "dur": 1.2,
+     "y": 0.37,
+     "rot": -3
+    }
+   ],
+   "stickers": [],
+   "fx": [
+    {
+     "src_t": 2.5,
+     "type": "hold:0.885:0.800:2.00"
+    },
+    {
+     "src_t": 64.5,
+     "type": "hold:0.885:0.800:2.20"
+    },
+    {
+     "src_t": 57.5,
+     "type": "hold:0.885:0.800:2.00"
+    }
+   ],
+   "sfx": [
+    {
+     "src_t": 66.0,
+     "name": "bruh",
+     "gain": 0.3
+    }
+   ],
+   "bleep": [
+    [
+     84.01,
+     84.25
+    ]
+   ],
+   "max_len": 59,
+   "min_len": 6,
+   "max_untouched": 12.0,
+   "jump_cuts": false,
+   "teaser": [
+    63.7,
+    66.1
+   ]
+  }
+ ]
+}

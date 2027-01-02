@@ -1,0 +1,124 @@
+{
+ "source": "/home/claude/gtaday/clips/jynxzi_m07.mp4",
+ "transcript": "/home/claude/gtaday/tx/jynxzi_m07.fixed.json",
+ "asr": "",
+ "min_word_prob": 0.5,
+ "min_narration": 0,
+ "cap_mode": "single",
+ "cap_size": 132,
+ "cap_colors": {
+  "OH": "yellow",
+  "MY": "yellow",
+  "GOSH": "yellow",
+  "GOD": "yellow",
+  "WOW": "yellow",
+  "BRO": "yellow",
+  "CHAT": "yellow",
+  "WAIT": "yellow",
+  "WHAT": "yellow",
+  "YO": "yellow",
+  "HOLY": "yellow",
+  "BRUH": "yellow",
+  "HUH": "yellow",
+  "GTA": "green",
+  "SIX": "green",
+  "6": "green",
+  "VI": "green",
+  "GOOD": "green",
+  "INSANE": "green",
+  "CRAZY": "green",
+  "PLAYING": "green",
+  "GAME": "green",
+  "FINALLY": "green",
+  "YES": "green",
+  "GRAPHICS": "green",
+  "BEAUTIFUL": "green",
+  "GO": "green",
+  "FIRE": "green",
+  "REAL": "green",
+  "WE": "green",
+  "W": "green",
+  "NO": "red",
+  "NAH": "red",
+  "CAN'T": "red",
+  "PLEASE": "red",
+  "STOP": "red",
+  "RUN": "red",
+  "COPS": "red",
+  "POLICE": "red",
+  "DEAD": "red",
+  "DIED": "red"
+ },
+ "hook_size": 80,
+ "note_size": 92,
+ "sfx_dirs": [
+  "/home/claude/gtaday/sfx_user_safe",
+  "/home/claude/studio/clipper/sfx/made",
+  "/home/claude/studio/clipper/sfx/drive",
+  "/home/claude/studio/clipper/sfx/cc0"
+ ],
+ "trans_sfx_gain": 0.0,
+ "layout": "blur",
+ "zoom": 1.0,
+ "clips": [
+  {
+   "title": "Jynxzi Was Sure It Was a Brilliant, Then His Queen Was Gone 😳",
+   "hook": "",
+   "ranges": [
+    [
+     5.5,
+     7.9
+    ],
+    [
+     9.4,
+     10.5
+    ],
+    [
+     11.8,
+     13.3
+    ],
+    [
+     19.5,
+     22.6
+    ],
+    [
+     36.3,
+     39.7
+    ],
+    [
+     39.8,
+     41.4
+    ],
+    [
+     52.0,
+     54.5
+    ],
+    [
+     56.3,
+     58.5
+    ],
+    [
+     59.2,
+     60.0
+    ],
+    [
+     61.3,
+     67.2
+    ],
+    [
+     68.3,
+     71.0
+    ]
+   ],
+   "notes": [],
+   "stickers": [],
+   "fx": [],
+   "sfx": [],
+   "bleep": [],
+   "max_len": 59,
+   "min_len": 6,
+   "max_untouched": 999.0,
+   "jump_cuts": false
+  }
+ ]
+}

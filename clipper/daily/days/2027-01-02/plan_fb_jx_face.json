@@ -1,0 +1,129 @@
+{
+ "source": "/home/claude/gtaday/clips/jxw_1030.mp4",
+ "transcript": "/home/claude/gtaday/tx/jxw_1030.fixed.json",
+ "asr": "",
+ "min_word_prob": 0.5,
+ "min_narration": 0,
+ "cap_mode": "single",
+ "cap_size": 132,
+ "cap_colors": {
+  "OH": "yellow",
+  "MY": "yellow",
+  "GOSH": "yellow",
+  "GOD": "yellow",
+  "WOW": "yellow",
+  "BRO": "yellow",
+  "CHAT": "yellow",
+  "WAIT": "yellow",
+  "WHAT": "yellow",
+  "YO": "yellow",
+  "HOLY": "yellow",
+  "BRUH": "yellow",
+  "HUH": "yellow",
+  "GTA": "green",
+  "SIX": "green",
+  "6": "green",
+  "VI": "green",
+  "GOOD": "green",
+  "INSANE": "green",
+  "CRAZY": "green",
+  "PLAYING": "green",
+  "GAME": "green",
+  "FINALLY": "green",
+  "YES": "green",
+  "GRAPHICS": "green",
+  "BEAUTIFUL": "green",
+  "GO": "green",
+  "FIRE": "green",
+  "REAL": "green",
+  "WE": "green",
+  "W": "green",
+  "NO": "red",
+  "NAH": "red",
+  "CAN'T": "red",
+  "PLEASE": "red",
+  "STOP": "red",
+  "RUN": "red",
+  "COPS": "red",
+  "POLICE": "red",
+  "DEAD": "red",
+  "DIED": "red"
+ },
+ "hook_size": 80,
+ "note_size": 92,
+ "sfx_dirs": [
+  "/home/claude/gtaday/sfx_user_safe",
+  "/home/claude/studio/clipper/sfx/made",
+  "/home/claude/studio/clipper/sfx/drive",
+  "/home/claude/studio/clipper/sfx/cc0"
+ ],
+ "trans_sfx_gain": 0.0,
+ "layout": "blur",
+ "zoom": 1.25,
+ "clips": [
+  {
+   "title": "Jynxzi Begged His Mods to Turn Off the AI Face Filter 😭",
+   "hook": "",
+   "ranges": [
+    [
+     0.0,
+     2.9
+    ],
+    [
+     3.6,
+     5.9
+    ],
+    [
+     7.9,
+     9.5
+    ],
+    [
+     11.1,
+     13.2
+    ],
+    [
+     13.5,
+     15.0
+    ],
+    [
+     16.1,
+     19.5
+    ],
+    [
+     19.7,
+     22.0
+    ],
+    [
+     23.0,
+     24.9
+    ],
+    [
+     27.7,
+     31.0
+    ],
+    [
+     33.7,
+     34.6
+    ]
+   ],
+   "notes": [],
+   "stickers": [],
+   "fx": [],
+   "sfx": [],
+   "bleep": [
+    [
+     4.99,
+     5.57
+    ],
+    [
+     21.43,
+     21.81
+    ]
+   ],
+   "max_len": 59,
+   "min_len": 6,
+   "max_untouched": 999.0,
+   "jump_cuts": false
+  }
+ ]
+}
